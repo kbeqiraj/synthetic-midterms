@@ -49,6 +49,30 @@ The model is built in layers, and each one moves the answer closer.
 
 The AI voters with the turnout model were already closer than the polls. The correction did the rest. It measures how far AI voters fell short in 2010, 2014, 2018 and 2022 for each point of special election swing, and adds that back. In 2026 that was 0.376 points for each of 13.8 points of swing, or 5.2 points.
 
+## What the AI voters add
+
+I added this check after the run, so it is not part of the locked method. It keeps the same people, the same turnout model and the same correction, and swaps only where the vote comes from.
+
+**Reading the news is worth about 6 points.** These are the 2026 numbers before any correction.
+
+| Where the vote comes from | Democratic lead | Miss |
+|---|---|---|
+| Plain rule: everyone votes as they did for president in 2024 | 3.4 | 11.0 |
+| AI voters without the news | 4.1 | 10.3 |
+| **AI voters with the news** | **10.0** | **4.4** |
+
+Without the news, the AI voters behave like the plain rule. With it, the same 1,000 voters move 6 points toward the real result.
+
+**With the correction, this model is the only version that is close in every midterm.**
+
+| Where the vote comes from | Added by the correction | 2026 | 2026 miss | Average miss, 2010 to 2022 |
+|---|---|---|---|---|
+| **AI voters (this model)** | **5.2** | **15.0** | **0.6** | **1.1** |
+| Plain rule: last presidential vote | 7.9 | 11.3 | 3.1 | 1.6 |
+| Plain rule: party | 9.9 | 14.1 | 0.3 | 3.9 |
+
+The party rule has Democrats and people who lean Democratic vote Democratic, Republicans and people who lean Republican vote Republican, and everyone else split evenly. It lands close in 2026 but misses the past midterms by 3.9 points on average, and it needs almost 10 points of correction to get there. The AI voters need the least correction and hold up in both columns. As above, the past midterms are a consistency check.
+
 ## Why the result holds up
 
 * **The method was locked first.** GitHub stamped the lock before the first step of the run started. The logs in `run_logs` carry the start and end time of every step.
