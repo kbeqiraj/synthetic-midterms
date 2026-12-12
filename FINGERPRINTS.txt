@@ -1,0 +1,59 @@
+SHA256 fingerprints of every file the run uses.
+Each line: fingerprint, size in bytes, path. Check one with: shasum -a 256 <file>
+
+In this repository
+9153794cb05eba9471e8dae83abe5c6ff546211671db2e0736f684cd31166cdc            82  requirements.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855             0  crowd/__init__.py
+905d505f6a56177a8bbeb5458eb4841771f0535f8e7565de60fe1e912f9a2337          4015  crowd/ask.py
+d489b16d2d3df30f70a7a3bc8b315a5bd87cc58fc8fe6a18ef5ffccc3c77d4b7          2206  crowd/assemble.py
+882a6dc1a2a85ca6e5c886d3612db11d80f0ab35166a27b7d7a3cbe713f19f4c          2262  crowd/correct.py
+7b4412abf3d904f260111ad2dc66fe700e46589647d4602f47e711d2ae338fa2          1352  crowd/history.py
+b797d8e296597f5479dda23b452a70a3720c9541c268ae1519716450d140da35          6771  crowd/mood.py
+4e8a977a44c6b33aa73dd1c3aa196461c6b011cb68a41033281a539e452d0c64          9035  crowd/people.py
+036f48a699954657a311aa9785f5b5cbe794278294a3693666a0bbb105b204bd          1167  crowd/spread.py
+b46d45173c6ef23556db8b7485af64ddc1d213d1a321ed6deacc54ee93562c25          3070  crowd/turnout.py
+8c1a012c96a048cee0f7e36eefedfaa1ca2ead4408aae8b28c4dc8e5cdc20c7a           363  data/approval_history.json
+45731ef3dc26273c40e529f31cf3d04d3bdaaefdf71924cd93157a484abd7bd0           961  data/governor_races_va_nj.json
+bb1a9e0ce4fad5afecf36d5c17e6434fb8624885d4d4fdb8c76d7cc46d51479f          1211  data/house_vote_history.json
+0930557ea22ba54365bde9723e81975958dd9f558a199a7995765d0f05b91bf8          8358  data/news_2010.json
+334cba37b4b17f43b9a42aad4d799112edec51c23788415726e89c3e69bb7c8f         15584  data/news_2014.json
+ca441bf74daa7369d70193d2bc46c5094d9e866ee979b063abd6e8794872d629         17825  data/news_2018.json
+2a65024476ed8105a16e93462d30b8f1a57e0c65b265569001723c78e14aeed1         48443  data/news_2022.json
+0a083fa8a8968ed659514a1b57da1d1f1296b7eb0c398e5e1ee9d406ad187694         62701  data/news_2026.json
+511914807bbec4b25647f5d522350cbdcd5b699d3dd8408c3ecb49248a941b05           756  data/polls_2026.json
+7785c977cc5959ceac999e3f1e6fe69e1b66bad5e98b88bad8d839bdc29c9057          1228  data/polls_past_midterms.json
+6cf2949b69afe8e7db5eaab1ee80cb722c59d2245896fd7b4e761aaf05920123           235  data/results_2026_national.json
+16897f858e7712fe4a09a777eac5f842b7f129b6e10bc885d891fb6c3e2939ac          2133  data/results_2026_states.json
+3c368693804581a7483e597731c2e9453486c14c24fbb4953e7cb3cec3ddfd6c         17570  data/special_elections.json
+d8d019783183cf5e1b9016e6513105fa778220faf9f3b99b2f8022b52c1f4841          4098  data/special_elections_2026.json
+4efa7a9745af074df8ce263690f00f0790d2cb9919993eb4a4f34583d8188452          3460  steps/0_nc_early_vote.py
+51ebd601473ecca185271f84cb7c0589022c6e758471d8fe9bdfb64af00d5207          9158  steps/0b_early_vote_states.py
+4d41d84d2acfd2fba77502f86f026e61d0819f978edf19a048f84cb23c93bc0e          1611  steps/0c_presidential_year_balance.py
+4e35f258b32659fbbfe7a9d2d23e1fb55c5cd350c26a50ed6b7b3857a0439b97          6334  steps/1_is_the_ai_blind.py
+070ee96c8e7bc3fa3d40263b908394a72c8f55a790012b33a2b45ef224750987          5126  steps/2_made_up_news_test.py
+8c047b968c6da5520b0f70528d91fed05d98eabd61a13b16ff47dd7b2f00f985          1985  steps/3_practice_runs.py
+01e1024511dcfeb91333abc74d288c38dfaea9f0a79ef0a4db1e0ebf93556bcd          2870  steps/4_ask_the_voters.py
+ff0ebc2946aaabea210fa619d87ee140a02230332a6460120e9fe141edb8a014          6412  steps/5_national_result.py
+e30889f4ef7cc3228b1098b98e824433518f82e89ae34207f928625c6a5567dd          3037  steps/6_state_races.py
+9799a5b0ea153a6c81456784fbeee236fd6d3251863b67a842064d006bcf09b6          2329  steps/7a_mood_rules_past_test.py
+b2a0f38da1ce10a8eea459dbd466f969a9b8b90a6cc789c0b6d34431d93ed768          2653  steps/7b_each_mood_rule.py
+7d6a813baef1d06b887cc48db11c713a5358acad5927b6ddc04769a4eeeeed53          1143  steps/common.py
+
+Not in this repository (too big for GitHub, or saved copies of other people's pages)
+543838b1116aa97e2e3e8976b9c5bf0224253233fa38757805b1cbff43db46ec     143996970  survey/cumulative_2006-2025.feather
+bbf73ce8f570369f0e0fb4b347ea7882d2c2db755b92c007cc5bbe5c7bd18394     276030528  nc_voter_history/2016-12-10.zip
+46637d737c8a217a654b4551368821f0f40ce2442cf347c7ff0014b8ec11ec75     325441557  nc_voter_history/2021-01-16.zip
+130558f6f66d7383e8b4d9f391137594a3a3eba2ffcbc905235d139af2d57401     347499207  nc_voter_history/2026-12-06.zip
+dfde90e54fc624540fe0413508c65ea8b4060f681b0deef6b287ec5122c5a551          8675  early_vote_files/early_vote_2010_sheet.csv
+15763672624f020e5089be65cd66e760f1631ffd1e5b1577d9232991acc60c96          9560  early_vote_files/early_vote_2012_sheet.csv
+d6cd377afaee29cdbb0a38b1d89c280301d0a3927611d3e8b7db613530374859         10664  early_vote_files/early_vote_2014_sheet.csv
+7c576706a3b78d69b82501bd16065a61764ba492df4b08c62b2bfff10f1fbf9c         11649  early_vote_files/early_vote_2016_sheet.csv
+44ab9faa21efd2a97317374cc7bb65ce792c99e1a797285ca3e8c8f2f656700f         11512  early_vote_files/early_vote_2018_sheet.csv
+e758bca64ab0fe22c510986f9ba36a56b91286d55ae15465297c5d6434ab71af        273301  early_vote_files/ev_state_daily_2026-11-03.csv
+d169ebe418cc67265a2783c69954683da5799386ec833321693237d49eb8f386         35733  early_vote_files/party_registration_2026-11-03.csv
+bb905c9f25550245d4efabc764e212b414ab5ebc80782887ae15a8ca5b18bf10          2013  early_vote_files/registration_fall_2010.json
+d2aed30821e5b21ead8084a32e74fa2507bc285e9ae0c77940efd62c9189476f          2071  early_vote_files/registration_fall_2012.json
+70458ca51638c70f18f779ed64cd3639060d4d86429db3beadaf5f8e6fc06a7a          2071  early_vote_files/registration_fall_2014.json
+2ca22c47440b772c32c5973cdeebe3120000d30e083a3b1ff4dea41eae5600f7          2125  early_vote_files/registration_fall_2016.json
+4728b08d54c53a411ad6ee202dea5e0e463cdab013dc3eb8a75075bef9ee6d1f          2121  early_vote_files/registration_fall_2018.json
+6d4d50e96f4324d1feb17c4c6781bcef9948e1b91dfc392290c68c437b1a4914          2130  early_vote_files/registration_fall_2020.json

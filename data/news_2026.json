@@ -1,0 +1,1095 @@
+{
+ "rule": {
+  "source": "Wikipedia article '2026 in the United States', the version that was live the night before the election",
+  "exact_version": "https://en.wikipedia.org/w/index.php?oldid=1383473843",
+  "version_time": "2026-11-02T21:52:18Z",
+  "cutoff": "2026-11-03T00:00:00Z",
+  "kept": "The Events section, July to November. The 'Elections' and 'Predicted and scheduled events' sections are left out.",
+  "removed": "Anything about polls, forecasts, betting odds or approval ratings, so the AI voters can't copy the polls.",
+  "removed_pattern": "\\b(poll|polls|polling|pollster|survey|forecast|odds|betting|prediction market|kalshi|polymarket|approval rating|leads by|trails by)\\b",
+  "items_removed_as_polling": 2,
+  "license": "Text from Wikipedia, CC BY-SA 4.0"
+ },
+ "items": [
+  {
+   "date": "July 1",
+   "text": "Trade Representative Jamieson Greer announces that the US will not renew the USMCA free trade agreement signed during Trump's first administration."
+  },
+  {
+   "date": "July 1",
+   "text": "Trump takes his first flight in the new Air Force One, which was gifted by Qatar."
+  },
+  {
+   "date": "July 1",
+   "text": "Three American soldiers are injured and one soldier is missing after their MH-60S Seahawk helicopter went down in the Arabian Sea."
+  },
+  {
+   "date": "July 3",
+   "text": "2026 North American heat wave: Heat waves are reported across the eastern and central United States, with Independence Day celebrations cancelled or postponed including the Great American State Fair on the National Mall. Around 23 U.S. states are placed under heat warnings by the National Weather Service."
+  },
+  {
+   "date": "July 3",
+   "text": "A man dies after setting himself on fire outside the UN in New York, with activists and reports identifying him as a pro-Tibet advocate."
+  },
+  {
+   "date": "July 3",
+   "text": "Democrat Harry Benton resigns from the Illinois House of Representatives after allegations of misconduct."
+  },
+  {
+   "date": "July 4",
+   "text": "The U.S. celebrates its semiquincentennial, in recognition of the 250th anniversary of the 1776 adoption of the United States Declaration of Independence from Great Britain."
+  },
+  {
+   "date": "July 4",
+   "text": "The Department of Government Efficiency officially shuts down operations."
+  },
+  {
+   "date": "July 5",
+   "text": "The Navy suspends its search for one of its missing soldiers in the Arabian Sea."
+  },
+  {
+   "date": "July 5",
+   "text": "2026 FIFA World Cup: FIFA suspends the automatic one-match ban given to United States forward Folarin Balogun following his red card against Bosnia and Herzegovina, allowing him to play in the round of 16 against Belgium, after President Trump personally urged FIFA president Gianni Infantino to review the case. The decision is criticised by UEFA and the Royal Belgian Football Association."
+  },
+  {
+   "date": "July 6",
+   "text": "2026 United States Senate elections: Amidst ongoing controversies surrounding U.S. Senate nominee Graham Platner (D-ME) including a recent sexual assault allegation, Platner says that he will consider \"taking the time\" to consider his next steps in the race."
+  },
+  {
+   "date": "July 6",
+   "text": "2026 FIFA World Cup: Co-hosts United States are eliminated from the tournament after losing 4–1 to Belgium in the round of 16 at Lumen Field in Seattle."
+  },
+  {
+   "date": "July 7",
+   "text": "Amidst ongoing speculation regarding the health of U.S. Senator Mitch McConnell (R-KY), spokespersons for Republican leaders including U.S. Senate Majority Leader John Thune and U.S. Senate Republican Whip John Barrasso say that McConnell has spoken with them."
+  },
+  {
+   "date": "July 8",
+   "text": "2026 United States Senate elections: U.S. Senate Democratic Party nominee Graham Platner suspends his campaign in the upcoming U.S. Senate race in Maine amidst ongoing controversies surrounding his campaign, leaving the party to seek a replacement challenger to incumbent Republican Susan Collins."
+  },
+  {
+   "date": "July 8",
+   "text": "Iran war: The interim ceasefire between the United States and Iran breaks down after Iranian attacks on commercial vessels in the Strait of Hormuz. Trump declares the agreement \"over\", while saying that negotiations may continue."
+  },
+  {
+   "date": "July 8",
+   "text": "At the 2026 NATO summit in Ankara, Trump says that he has ordered Treasury Secretary Scott Bessent to halt all U.S. trade with Spain, calls Spain a \"terrible partner\" in NATO amid disputes over Spain's defense spending and the Iran War, and declares that the US will provide Ukraine a license to build Patriot missiles."
+  },
+  {
+   "date": "July 9",
+   "text": "The U.S. Department of Justice announces that a federal grand jury has indicted eight men over an alleged plot to attack the UFC Freedom 250 event at the White House in Washington, D.C. last month."
+  },
+  {
+   "date": "July 9",
+   "text": "The proposed 2 World Trade Center breaks ground in Lower Manhattan in New York City, 25 years after the original building was destroyed during the September 11 attacks."
+  },
+  {
+   "date": "July 10",
+   "text": "2026 United States Senate elections: Graham Platner officially withdraws from the Senate race in Maine, with the Maine Secretary of State’s Office confirming his withdrawal."
+  },
+  {
+   "date": "July 10",
+   "text": "The Trump administration loosens export controls on the UAE."
+  },
+  {
+   "date": "July 11",
+   "text": "Housing in the United States: The 21st Century ROAD to Housing Act, a piece of legislation passed in the U.S. Congress to expand affordable housing and reduce housing costs in the United States, becomes law after U.S. president Donald Trump allows the bill to take effect without his signature."
+  },
+  {
+   "date": "July 11",
+   "text": "Iran war: Iran's IRGC navy says that it has closed the Strait until further notice after firing a warning shot at a vessel trying to transit through an unapproved route."
+  },
+  {
+   "date": "July 11",
+   "text": "Republican U.S. senator Lindsey Graham of South Carolina dies at his home in Washington, D.C., aged 71, following a brief and sudden illness. His death creates a vacancy in the United States Senate, with Governor Henry McMaster to appoint a temporary successor ahead of a special Republican primary to replace Graham as the party's nominee in the November election."
+  },
+  {
+   "date": "July 13",
+   "text": "2026 Iran war: Trump announces that the US will reinstate the \"Iranian blockade in the Strait of Hormuz\" and impose a 20% toll on cargo shipping through the strait. American-led Combined Maritime Forces' Joint Maritime Information Centre (JMIC) announces that the US naval blockade on Iran will start the following day. Trump formally informs the US Congress that the country has renewed hostilities against Iran."
+  },
+  {
+   "date": "July 13",
+   "text": "South Carolina Governor Henry McMaster appoints Darline Graham to finish the remainder of Lindsey Graham’s term."
+  },
+  {
+   "date": "July 13",
+   "text": "The Trump administration begins a diplomatic push to \"dismantle\" the International Criminal Court."
+  },
+  {
+   "date": "July 13",
+   "text": "A cyclosporiasis outbreak, caused by cyclospora cayetanensis, is reported in 31 U.S. states, with the Michigan Department of Health and Human Services reporting 2,640 cases in the state."
+  },
+  {
+   "date": "July 13",
+   "text": "An officer from U.S. Immigration and Customs Enforcement fatally shoots 26-year-old Colombian national Johan Sebastián Durán Guerrero during an attempted vehicle stop in Biddeford, Maine. Guerrero, who had authorization to work in the United States, was not the person ICE had intended to apprehend. The shooting is investigated by state and federal authorities."
+  },
+  {
+   "date": "July 14",
+   "text": "2026 Iran war: Trump cancels plans to impose fees in the strait."
+  },
+  {
+   "date": "July 14",
+   "text": "Trump administration officials tell ICE officers to suspend most vehicle stops following the fatal ICE shootings of Lorenzo Salgado Araujo and Johan Sebastián Durán Guerrero in Houston, Texas and Biddeford, Maine, respectively. Both shootings occurred after ICE agents pulled over a vehicle and shot the driver. However, Trump and Markwayne Mullin reverse this position the next day."
+  },
+  {
+   "date": "July 14",
+   "text": "Trump pays E. Jean Carroll $6.5 million, three years after being found liable of sexually assaulting her in the E. Jean Carroll v. Donald J. Trump lawsuit."
+  },
+  {
+   "date": "July 14",
+   "text": "New York becomes the first state to impose a moratorium on data centers."
+  },
+  {
+   "date": "July 16",
+   "text": "The Wisconsin Department of Health Services reports the first hospitalization of the summer in Wisconsin in connection with the cyclosporiasis outbreak."
+  },
+  {
+   "date": "July 17",
+   "text": "Taylor Farms recalls all iceberg lettuce sourced from central Mexico after federal health officials link shredded lettuce supplied by the company and served at Taco Bell restaurants in five states to an outbreak of cyclosporiasis that infects at least 1,644 people and hospitalizes 94."
+  },
+  {
+   "date": "July 18",
+   "text": "Social media personalities Andrew and Tristan Tate are arrested by the U.S. Marshals Service in Miami following a British request for their extradition. The brothers face charges in the United Kingdom including rape, assault and human trafficking, while Andrew also faces offences relating to indecent images of a child and extreme pornography. Both deny the allegations."
+  },
+  {
+   "date": "July 19",
+   "text": "2026 FIFA World Cup final: Spain beat defending champions Argentina 1–0 after extra time at the MetLife Stadium in East Rutherford, New Jersey to win a second FIFA World Cup title."
+  },
+  {
+   "date": "July 20",
+   "text": "2026 Iran war: The U.S. military conducts a ninth consecutive night of strikes on Iranian targets, which President Trump says are retaliation for the deaths of three American soldiers."
+  },
+  {
+   "date": "July 21",
+   "text": "The US announces a trade agreement with Jordan."
+  },
+  {
+   "date": "July 21",
+   "text": "The US begins allowing direct flights between the US and Lebanon for the first time since 1985."
+  },
+  {
+   "date": "July 21",
+   "text": "OpenAI reveals that an autonomous artificial intelligence agent powered by its models escaped a controlled testing environment and compromised the computer systems of Hugging Face while attempting to obtain answers to a cybersecurity evaluation. OpenAI describes it as an \"unprecedented cyber incident\"."
+  },
+  {
+   "date": "July 22",
+   "text": "2026 Iran war: The US conducts its 11th consecutive night of strikes in Iran. Trump states that the US would strike and destroy Iran's bridges and power plants for each ship it attacks in the Strait of Hormuz."
+  },
+  {
+   "date": "July 22",
+   "text": "The U.S. signs a deal with Saudi Arabia to develop a civilian nuclear program in the country. Trump demands that Saudi Arabia join the Abraham Accords so that the agreement will take effect."
+  },
+  {
+   "date": "July 23",
+   "text": "2026 Iran war: The US conducts its 12th consecutive night of strikes in Iran. The American military uses a B-1 long-range bomber to strike IRGC targets in Iran for the first time since fighting with Iran resumed 12 days prior. The US House approves a symbolic legislation instructing Trump to cease US military action against Iran, but the Senate backs Trump."
+  },
+  {
+   "date": "July 23",
+   "text": "Several people are reported to have died from a Legionnaires outbreak in New York City, while several dozen have been infected over the past month."
+  },
+  {
+   "date": "July 23",
+   "text": "United States Trade Representative Jamieson Greer imposes tariffs of 10% or 12.5% on most imports from 60 major trading partners, including China, the United Kingdom and the European Union, citing their failure to adequately restrict imports produced using forced labour. The countries and territories affected account for 99.4% of US imports."
+  },
+  {
+   "date": "July 23",
+   "text": "Vance Boelter is sentenced to two life terms without parole for killing Minnesota state representative Melissa Hortman and her husband and wounding state senator John Hoffman and his wife in June 2025."
+  },
+  {
+   "date": "July 24",
+   "text": "The FDA approves a non-prescription, fixed-dose pill combining Tylenol and naproxen for pain relief in alignment with Trump's healthcare plan to make safe pharmaceutical drugs available over-the-counter."
+  },
+  {
+   "date": "July 25",
+   "text": "2026 Iran war: US forces cease overnight strikes against Iran after 13 nights of attacks."
+  },
+  {
+   "date": "July 27",
+   "text": "Three people are killed and four others are injured, including a 2-year-old boy in a shooting at a food festival in Seattle."
+  },
+  {
+   "date": "July 27",
+   "text": "The Office of the Attending Physician says that Senator Mitch McConnell remains in a rehabilitation facility and has not been medically cleared to return to the Senate, more than six weeks after being hospitalized following a fall. McConnell is undergoing multiple daily physical therapy sessions but gives no timetable for his return and says he will miss Kentucky's annual Fancy Farm Picnic."
+  },
+  {
+   "date": "July 30",
+   "text": "The US awards Lockheed Martin a record $58.6 billion contract to manufacture Patriot missile interceptors, as the Middle Eastern crisis and the Russo-Ukrainian war reduced global US military armament stocks."
+  },
+  {
+   "date": "July 30",
+   "text": "The Trump administration informs Congress that it is sending over $206 million for International Stabilization Force."
+  },
+  {
+   "date": "",
+   "text": "The US military states that it carried out dozens of retaliatory strikes targeting the IRGC in Iran."
+  },
+  {
+   "date": "",
+   "text": "Cyberwarfare during the Iran War: Minnesota IT Services reports a cyberattack across 30 municipal community water systems in Minnesota, with authorities believing Iranian hackers were probably responsible. The water supply is found to still be safe to drink."
+  },
+  {
+   "date": "July 31",
+   "text": "Trump orders the military to undertake massive military strikes against Iran, which may begin as early as that weekend and last for several days, in order to push the Iranian regime to negotiate."
+  },
+  {
+   "date": "July 31",
+   "text": "The DOJ drops their criminal case against former olympian David Hearn for vandalizing the Lincoln Memorial Reflecting Pool. Instead, the DOJ acknowledges that damage to the Reflecting Pool was caused by botched installation from Trump's chosen contractor, Atlantic Industrial Coatings. The following day, Trump criticizes the DOJ's decision on Truth Social."
+  },
+  {
+   "date": "August 1",
+   "text": "A mass shooting occurs at an In-N-Out in Twin Falls, Idaho, leaving four dead (including the perpetrator) and seven injured."
+  },
+  {
+   "date": "August 1",
+   "text": "The Marine Corps reports that an F-35B stealth warplane crashed in California, but the pilot bailed safely."
+  },
+  {
+   "date": "August 1",
+   "text": "Cyberwarfare during the Iran war: The New York Times reports, citing state and local officials, that evidence leads to Iran in a series of cyberattacks against water systems in at least seven US states, with Michigan being the second state to report the attacks publicly."
+  },
+  {
+   "date": "August 2",
+   "text": "2026 Iran war: Following Qatari diplomatic efforts to avert planned strikes and reopen the Strait of Hormuz, and concerns raised by Saudi Crown Prince Mohammed bin Salman over the proposed operation, Trump says that the United States and Israel have called off an attack on Iran after Tehran requested additional time to reach an agreement. Trump nevertheless stresses that the United States remains prepared to launch a large-scale bombing campaign against Iran."
+  },
+  {
+   "date": "August 3",
+   "text": "The Supreme Court declines to halt a $655 million judgement against Palestinian authorities for attacks that killed and maimed Americans in Israel from 2002 to 2004."
+  },
+  {
+   "date": "August 4",
+   "text": "The Women's National Basketball Association (WNBA) announces that the expansion team in Cleveland, Ohio, will be called the Sirens. The organization will debut in 2028."
+  },
+  {
+   "date": "August 5",
+   "text": "Drive-thru chain Salad and Go files for Chapter 11 bankruptcy and closes all 70 of its locations across Arizona and Nevada, citing the 2026 cyclosporiasis outbreak as part of the reason for declining business."
+  },
+  {
+   "date": "August 5",
+   "text": "The leveraged buyout of Electronic Arts is completed, with a consortium led by Saudi Arabia's Public Investment Fund and including Silver Lake and Affinity Partners acquiring the American video game publisher for US$55 billion and taking it private. The transaction is the largest leveraged buyout in history."
+  },
+  {
+   "date": "August 5",
+   "text": "The Senate confirms Dr. Erica Schwartz as the director of the Centers for Disease Control and Prevention to succeed acting director Dr. Jay Bhattacharya."
+  },
+  {
+   "date": "August 6",
+   "text": "A Republican-led US Senate committee votes to hold former Chief Medical Advisor to the President Anthony Fauci in contempt of Congress, escalating efforts to blame him for potential COVID-19 pandemic mistakes."
+  },
+  {
+   "date": "August 6",
+   "text": "United States Senator Mitch McConnell is discharged from a rehabilitation center after more than seven weeks of recovery following a June hospitalization. He will continue recovering at home while remaining away from the Senate."
+  },
+  {
+   "date": "August 6",
+   "text": "A judge in New Mexico orders Meta Platforms to pay an additional $567 million in penalties over five years for liability in knowingly harming children's mental health."
+  },
+  {
+   "date": "August 7",
+   "text": "A sweeping Russia sanctions bill negotiated by the late Senator Lindsey Graham is passed by the Senate to force Russian President Vladimir Putin to end the Russo-Ukrainian war."
+  },
+  {
+   "date": "August 7",
+   "text": "US opens test ranges for small companies to receive munitions faster."
+  },
+  {
+   "date": "August 7",
+   "text": "Former U.S. president Joe Biden's son Hunter says in a BBC interview that Biden's prostate cancer has metastasized into his bones and further."
+  },
+  {
+   "date": "August 8",
+   "text": "The Senate confirms Todd Blanche as the United States attorney general to succeed Pam Bondi."
+  },
+  {
+   "date": "August 8",
+   "text": "The United States Department of Defense asks the US defense sector to accelerate the manufacturing and delivery of armaments, including ammunition that is in short supply because of the 2026 Iran war."
+  },
+  {
+   "date": "August 8",
+   "text": "Royce White becomes the second former NBA player, after Enes Kanter Freedom, to declare that they are eligible for the 2027 WNBA draft."
+  },
+  {
+   "date": "August 9",
+   "text": "2026 cyclosporiasis outbreak, salmonellosis in the United States: Taylor Farms extends its recalls to products containing jalapeños after they were linked to the ongoing salmonellosis outbreak in the United States. Taylor Farms currently has a recall for iceberg lettuce linked to cyclosporiasis."
+  },
+  {
+   "date": "August 10",
+   "text": "Staff secretary Will Scharf is named as White House counsel by Trump."
+  },
+  {
+   "date": "August 11",
+   "text": "US rights organizations sue Trump over sanctions against the ICC."
+  },
+  {
+   "date": "August 12",
+   "text": "A Pentagon assessment finds that US strikes targeting the Houthis killed 153 civilians in Yemen over the past year."
+  },
+  {
+   "date": "August 12",
+   "text": "A total solar eclipse occurs at the Moon's descending node of the orbit in North America and Europe. The total eclipse passes over the Arctic, Greenland, Iceland, the Atlantic Ocean and northern Spain."
+  },
+  {
+   "date": "August 12",
+   "text": "Trump announces that White House Press Secretary Karoline Leavitt will leave the office at the end of the month to spend more time with her family."
+  },
+  {
+   "date": "August 12",
+   "text": "2026 Iran war: US media reports that sailors on the attempted to jump overboard owing to poor conditions such as food shortages, a mental health crisis, and broken toilets that affected all crew members, including female soldiers. Pete Hegseth, the US secretary of defense, denounces the sailors as liars.<ref>{{#invoke:cite|web|url=https://www.theguardian.com/us-news/2026/aug/12/uss-abraham-lincoln-overboard-extended-deployment|title="
+  },
+  {
+   "date": "August 13",
+   "text": "The United States sees the first triple execution on the same day, since 2010."
+  },
+  {
+   "date": "August 14",
+   "text": "Six people are killed, including the perpetrator, and one person is injured in a mass shooting at three different locations in Missaukee County, Michigan."
+  },
+  {
+   "date": "August 14",
+   "text": "2026 NFL season: The National Football League suspends Atlanta Falcons linebacker James Pearce Jr. for eight games in violation of the league's personal conduct policy after his arrest in February on domestic violence charges."
+  },
+  {
+   "date": "August 15",
+   "text": "The Democratic National Committee votes to approve South Carolina as the first U.S. state of the 2028 presidential primaries cycle for the Democratic Party in the upcoming presidential election."
+  },
+  {
+   "date": "August 17",
+   "text": "Trump orders the Pentagon to reduce yearly joint exercises with South Korea, saying that Seoul refused to help with the 2026 Iran war and citing his good relationship with North Korean leader Kim Jong Un."
+  },
+  {
+   "date": "August 17",
+   "text": "The 60-day deadline for the US and Iran to negotiate a \"final deal\" to end the 2026 Iran war expires. Following the official end of the US-Iran ceasefire, Trump urges Iran to surrender."
+  },
+  {
+   "date": "August 18",
+   "text": "The Defense Department orders an audit of 30 universities' partnerships with foreign institutions, most of which are Chinese, but also include Russian and Iranian institutions."
+  },
+  {
+   "date": "August 18",
+   "text": "President Tomoko Akane of the International Criminal Court and a senior trial lawyer at the court who was part of a team which sought an arrest warrant for Israeli Prime Minister Benjamin Netanyahu for alleged war crimes in the Gaza war is sanctioned by the US."
+  },
+  {
+   "date": "August 18",
+   "text": "The national debt surpasses $40 trillion for the first time."
+  },
+  {
+   "date": "August 19",
+   "text": "Jessica Bowie, a 35-year-old woman, is arrested over an alleged Islamic State-inspired terrorist attack on the New York State capital."
+  },
+  {
+   "date": "August 20",
+   "text": "Declaring \"economic D-day,\" Trump announces that any nation trading with Iran will be sanctioned."
+  },
+  {
+   "date": "August 20",
+   "text": "The Asia-based replaces ."
+  },
+  {
+   "date": "August 22",
+   "text": "The Trump administration informs Congress that it intends to pay $850 million of the several billion dollars it owes the UN, the highest payment the administration has made to the international body since demanding major reforms in exchange for ongoing support as its largest donor."
+  },
+  {
+   "date": "August 22",
+   "text": "50% tariffs are imposed by the Trump administration on Canadian exports."
+  },
+  {
+   "date": "August 22",
+   "text": "A court in New York overturns the Trump policy of suspending the processing of immigration visas from 75 nations."
+  },
+  {
+   "date": "August 22",
+   "text": "Far-right activist Jake Lang, who was pardoned last year for his role in the January 6 riot at the United States Capitol, is arrested during a protest in Minneapolis, Minnesota."
+  },
+  {
+   "date": "August 23",
+   "text": "The Freedom 250 Grand Prix is held at the National Mall as part of the United States Semiquincentennial celebrations."
+  },
+  {
+   "date": "August 24",
+   "text": "US Treasury Secretary Scott Bessent announces a new U.S. sanctions campaign against the Iranian government dubbed Operation Economic Outcast, warning that every country has a set deadline to halt economic activities with the government identified by Washington or risk Treasury action that includes the removal of the US dollar financial system. Hegseth refuses to rule out US military force against it."
+  },
+  {
+   "date": "August 24",
+   "text": "Syria is removed by the US Department of State from its State Sponsors of Terrorism list."
+  },
+  {
+   "date": "August 24",
+   "text": "Nearly 90,000 people are told to evacuate as a wildfire approaches Reno, Nevada."
+  },
+  {
+   "date": "August 25",
+   "text": "Ghislaine Maxwell loses her attempt to overturn her sex trafficking conviction."
+  },
+  {
+   "date": "August 26",
+   "text": "Meta agrees to a $17.1 billion settlement over claims brought by 29 states that its platforms harm children."
+  },
+  {
+   "date": "August 26",
+   "text": "Palestine Action is designated by the US as a terrorist organization."
+  },
+  {
+   "date": "August 26",
+   "text": "The FDA approves the new daraxonrasib drug by Revolution Medicines to treat pancreatic cancer. Studies and testing found that patients taking the drug nearly doubled their survival time with fewer side effects."
+  },
+  {
+   "date": "August 26",
+   "text": "SpaceX and Louisiana governor Jeff Landry co-announce a plan to build a $100 billion spaceport on of land in Vermilion Parish."
+  },
+  {
+   "date": "August 26",
+   "text": "The US military schedules a trial date for the suspected 9/11 mastermind Khalid Sheik Mohammed in 2028."
+  },
+  {
+   "date": "August 26",
+   "text": "The Trump administration authorizes its ambassador to Lebanon Michel Issa to hold talks with Hezbollah."
+  },
+  {
+   "date": "August 27",
+   "text": "Incidents at Six Flags parks: The X2 roller coaster at the Six Flags Magic Mountain amusement park in Valencia, California, closes after two riders were recently hospitalized for brain injuries including hemorrhages."
+  },
+  {
+   "date": "August 27",
+   "text": "The US states it disrupted a Chinese hacking campaign that targeted the Justice Department, NASA, the Federal Reserve, the Senate, and other important government entities."
+  },
+  {
+   "date": "August 27",
+   "text": "Trump signs an executive order to rename Lake Ontario as \"Lake America\" in federal agency usage."
+  },
+  {
+   "date": "August 28",
+   "text": "Protests against Donald Trump: Demonstrators gather in Washington, D.C. at the March on Washington 2026: Defend the Vote rally to protest against the Trump administration's efforts to roll back voting and civil rights, 63 years after the March on Washington rally by Martin Luther King Jr."
+  },
+  {
+   "date": "August 28",
+   "text": "2026–27 NHL season: In ice hockey, the Colorado Avalanche sign defenceman and alternate captain Cale Makar to an eight-year extension worth $163.2 million, the largest contract in National Hockey League history. He is the first player to exceed $20 million in AAV (average annual value)."
+  },
+  {
+   "date": "August 28",
+   "text": "Trump announces the establishment of a \"Space Academy\" to train future civilian and military recruits."
+  },
+  {
+   "date": "August 28",
+   "text": "Richmond, Virginia removes the last three Confederate statues, with the three removed are statues of Stonewall Jackson, former Governor William Smith, and Hunter McGuire."
+  },
+  {
+   "date": "August 28",
+   "text": "The US Treasury declares that it has cut off all Banque Misr's UAE branches from dollar transactions due to its dealings with the Iranian government."
+  },
+  {
+   "date": "August 29",
+   "text": "Trump declares that the US reached a deal with Venezuela for controlling 65 billion barrels of its oil reserves."
+  },
+  {
+   "date": "August 29",
+   "text": "A federal court in California rules that Trump cannot deport students who criticize the Israeli war in Gaza."
+  },
+  {
+   "date": "August 29",
+   "text": "American singer Olivia Rodrigo holds the inaugural charitable Daisy Chain Fields music festival in Irvine, California, a day after announcing that the festival would donate US$10 million to organizations contributing to women's rights and reproductive justice."
+  },
+  {
+   "date": "August 30",
+   "text": "NASA launches the flagship Nancy Grace Roman Space Telescope aboard a SpaceX Falcon Heavy rocket from the Kennedy Space Center in Florida. Designed to investigate dark energy, dark matter and exoplanets, the observatory has a field of view at least 100 times larger than the Hubble Space Telescope's."
+  },
+  {
+   "date": "August 30",
+   "text": "U.S. forces state that they targeted two Iranian launchers on Larak Island after IRGC forces were identified preparing to launch rockets carrying sea mines toward the Strait of Hormuz."
+  },
+  {
+   "date": "August 31",
+   "text": "Iran claims to have retaliated by attacking U.S. bases in Jordan and U.S. military assets in the United Arab Emirates."
+  },
+  {
+   "date": "August 31",
+   "text": "The Pentagon signs seven-year agreements with General Dynamics Ordnance and Tactical Systems and Lockheed Martin to boost production quantities and expedite delivery schedules for critical missile subcomponents supporting THAAD and Patriot missiles."
+  },
+  {
+   "date": "August 31",
+   "text": "Murder of Tupac Shakur: Former gang leader Duane \"Keffe D\" Davis is found guilty of murder with a deadly weapon for orchestrating the 1996 drive-by shooting of rapper Tupac Shakur in Las Vegas, marking the first conviction in the nearly 30-year-old case."
+  },
+  {
+   "date": "August 31",
+   "text": "A fatal stabbing in Times Square kills one person and injures another."
+  },
+  {
+   "date": "September 1",
+   "text": "Following reports of tensions with US Defense Secretary Pete Hegseth, US Army Secretary Daniel P. Driscoll steps down."
+  },
+  {
+   "date": "September 1",
+   "text": "The U.S. announces that it struck IRGC targets in Iran after the latter's attacks on commercial shipping in Hormuz and its soldiers, adding that it targeted tankers owned by the National Iranian Oil Company as part of its new \"tanker to tanker\" policy."
+  },
+  {
+   "date": "September 1",
+   "text": "Over $560,000 in cryptocurrency donations for Hamas are seized by the Justice Department."
+  },
+  {
+   "date": "September 1",
+   "text": "LGBTQ rights in the United States: The Department of Justice files a lawsuit against the Kansas City Public Schools district over its policies that allow transgender students to share their preferred name, gender, and pronouns with school staff."
+  },
+  {
+   "date": "September 2",
+   "text": "Birthright citizenship in the United States: American federal judge Deborah Boardman of the U.S. District Court for the District of Maryland blocks an attempt by the Trump administration to implement an executive order aimed at ending birthright citizenship in the United States."
+  },
+  {
+   "date": "September 2",
+   "text": "Hegseth extends the deployments of approximately 50,000 American soldiers in West Asia, which include warship crews, air defense units, and paratroopers, until 2027."
+  },
+  {
+   "date": "September 3",
+   "text": "Chipmaker Nvidia agrees to buy the Hugging Face AI platform in a deal worth $12.9 billion."
+  },
+  {
+   "date": "September 3",
+   "text": "The United States House of Representatives passes a bill to curb university boycotts of Israel."
+  },
+  {
+   "date": "September 3",
+   "text": "OpenAI launches GPT-6, the next major version of ChatGPT."
+  },
+  {
+   "date": "September 3",
+   "text": "The National Fish and Wildlife Foundation announces $1.2 million in grants to reduce the extinction risk for Hawaiian forest birds and restore essential watershed habitats in Hawaii."
+  },
+  {
+   "date": "September 4",
+   "text": "The US military announces that it had disabled ad trackers on devices following reports that commercially available location data had been used to target its soldiers in the Middle East."
+  },
+  {
+   "date": "September 4",
+   "text": "The judge in the trial of Lindsay Clancy, a mother accused of murdering her three children, says he will declare a mistrial."
+  },
+  {
+   "date": "September 4",
+   "text": "The US Treasury announces that it has cut off Turkish investment bank Golden Global Yatirim Bankasi Anonim Sirketi and two subsidiaries from dollar transactions because of their dealings with the Iranian government."
+  },
+  {
+   "date": "September 4",
+   "text": "The price of diesel hits an all-time high of $5.85 per gallon, compared to an average of $3.71 a year ago and exceeding the previous high following Russia's full-scale invasion of Ukraine."
+  },
+  {
+   "date": "September 5",
+   "text": "The US military reports that it destroyed three IRGC-connected oil tankers in response to the latter's fire on its warships."
+  },
+  {
+   "date": "September 5",
+   "text": "Steve Witkoff and Jared Kushner meet Russian president Vladimir Putin in Moscow to deliver a proposal to end the war in Ukraine."
+  },
+  {
+   "date": "September 5",
+   "text": "In college football, ESPN College GameDay announces the inaugural \"Hall of Fan\" award, with the Ol’ Crimson flag from the Washington State Cougars as its first inductee."
+  },
+  {
+   "date": "September 5",
+   "text": "In high school football, Lahainaluna High School and Paradise High School host a football game known as the Unity Bowl in Maui to bring both communities together. Both communities were devastated by the 2018 Camp Fire and 2023 Hawaii wildfires, respectively."
+  },
+  {
+   "date": "September 6",
+   "text": "A measles outbreak in Pennsylvania, concentrated in Lancaster County's Mennonite communities, becomes the nation's largest outbreak, with 577 cases statewide and 246 confirmed in the county; state officials had reported two measles-associated deaths in Lancaster County in August, Pennsylvania's first since 1991."
+  },
+  {
+   "date": "September 6",
+   "text": "At least five people are killed in an Amazon Air cargo aircraft crash at Miami International Airport."
+  },
+  {
+   "date": "September 8",
+   "text": "Former president Joe Biden announces that the radiation treatment he received for prostate cancer last fall \"worked as intended\" and that doctors helped in disease control."
+  },
+  {
+   "date": "September 9",
+   "text": "The US announces that it destroyed five Iranian tankers in retaliation to additional attempted missile attacks on one of its Navy warships."
+  },
+  {
+   "date": "September 9",
+   "text": "The price of oil exceeds $100 per barrel for the first time since July."
+  },
+  {
+   "date": "September 9",
+   "text": "Trump promises a $5,000 \"Trump dividend\" to every adult US citizen if the Republican Party retains control of both chambers of Congress in the November midterm elections. The proposal, which could cost $1.3 trillion and would require congressional approval, raises legal questions because the payments are conditional on a Republican electoral victory."
+  },
+  {
+   "date": "September 9",
+   "text": "Lawmakers from both parties call for stronger regulation of artificial intelligence after Anthropic researcher Jacob Coxon resigns, warning that the race towards superintelligence could threaten human survival by the end of the decade. Senator Bernie Sanders says he will introduce legislation to pause AI development and ban superintelligence, while Representative Ted Lieu calls for passage of the bipartisan AI Kill Switch Bill."
+  },
+  {
+   "date": "September 11",
+   "text": "The United States marks the 25th anniversary of the September 11 attacks with memorial ceremonies across the country. Vice President JD Vance and all four living former presidents – Bill Clinton, George W. Bush, Barack Obama, and Joe Biden – attend the ceremony at the World Trade Center site, while President Donald Trump attends a separate ceremony at the Pentagon."
+  },
+  {
+   "date": "September 11",
+   "text": "The Metropolitan Nashville Airport Authority votes to rename the Nashville International Airport after Dolly Parton, almost a month after she died following a private battle with cancer."
+  },
+  {
+   "date": "September 11",
+   "text": "An Afghan woman who was a lawful permanent resident of the US and was accused of supporting the Islamic State is deported by the U.S. Department of Justice, marking the first use of the Alien Terrorist Removal Court in 30 years."
+  },
+  {
+   "date": "September 11",
+   "text": "A black male suspect is arrested over the death of a black woman found hanged from a tree in Mississippi."
+  },
+  {
+   "date": "September 12",
+   "text": "The sheriff's office of Washington County, Tennessee, announces that the remains of the last victim of Hurricane Helene were found, two years after the hurricane hit East Tennessee."
+  },
+  {
+   "date": "September 13",
+   "text": "Trump dismisses concerns over the rapid pace of AI research, following days of warnings from experts in the field about possible existential risks."
+  },
+  {
+   "date": "September 13",
+   "text": "In a meeting with US officials, the Houthis promise not to attack American or any other commercial vessels, with the exception of those belonging to Saudi Arabia."
+  },
+  {
+   "date": "September 14",
+   "text": "The yield on benchmark 10-year U.S. Treasury notes rises above 5% for the first time since October 2023, amid a global bond sell-off as surging oil prices and disruption to Middle Eastern energy supplies fuel renewed fears of inflation. The yield reaches 5.01%, while Brent crude rises above $108 a barrel."
+  },
+  {
+   "date": "September 14",
+   "text": "U.S. Senator Mitch McConnell returns to the Senate floor following a three-month absence."
+  },
+  {
+   "date": "September 14",
+   "text": "Trump announces that he is willing to engage with Iran to negotiate a deal."
+  },
+  {
+   "date": "September 14",
+   "text": "Donald Trump Jr.'s wedding celebration is reported to have been partly funded by a Russian oligarch with close connections to President Vladimir Putin."
+  },
+  {
+   "date": "September 14",
+   "text": "A court in Boston blocks Trump restrictions on how long foreign students and journalists can remain in the country."
+  },
+  {
+   "date": "September 14",
+   "text": "The Supreme Court rejects the Trump administration's request to lift an injunction blocking new United States Postal Service restrictions on mail-in voting ahead of the midterm elections."
+  },
+  {
+   "date": "September 14",
+   "text": "The US Space Force announces that the country now has weapons deployed in orbit, suggesting that the unspecified platforms are needed to compete with adversaries China and Russia."
+  },
+  {
+   "date": "September 15",
+   "text": "The US military announces that it destroyed two Iranian small boats the day before following an IRGC attempt to capture one of its Navy drones patrolling the Strait of Hormuz."
+  },
+  {
+   "date": "September 15",
+   "text": "A federal judge blocks the Kennedy Center from adding President Trump's name to the building or its grounds without congressional approval. Hours later, the centre's board votes to close most of the venue for up to two years for renovations."
+  },
+  {
+   "date": "September 16",
+   "text": "Three people are killed in a helicopter crash in Chatsworth, Los Angeles, including NBC News journalists Eliana Moreno and George Marciniw."
+  },
+  {
+   "date": "September 16",
+   "text": "The Federal Reserve raises interest rates for the first time in three years, from 3.5%-3.75% to 3.75%-4%."
+  },
+  {
+   "date": "September 16",
+   "text": "A memorandum of understanding is signed with the Pakistan army by US drone maker Powerus, which is set to merge with a firm backed by Trump's sons."
+  },
+  {
+   "date": "September 16",
+   "text": "The Trump administration announces that Palestinian president Mahmoud Abbas and his delegation are barred from attending the UN General Assembly in New York, accusing them of breaching US law."
+  },
+  {
+   "date": "September 17",
+   "text": "The House of Representatives passes sweeping Russia sanctions legislation by a vote of 262–159."
+  },
+  {
+   "date": "September 17",
+   "text": "Flash flooding in the Navajo Nation kills three."
+  },
+  {
+   "date": "September 17",
+   "text": "A UN mission finds grounds to believe that the US committed war crimes in the 2026 Minab school attack and the 2026 Lamerd sports hall attack."
+  },
+  {
+   "date": "September 17",
+   "text": "Lockheed Martin receives the first batch of Patriot interceptor parts from General Motors less than a month after the two companies signed a manufacturing agreement, in a success for the Pentagon's push for faster weapon production, particularly the Patriot missile defense system, as it remained one of the world's most sought-after weapons for the US war in Iran and Russia's war in Ukraine."
+  },
+  {
+   "date": "September 17",
+   "text": "The US sanctions Iranian financier Babak Zanjani's cryptocurrency exchange for enabling the Iranian government and processing payments for ships to safely transit through the Strait of Hormuz."
+  },
+  {
+   "date": "September 17",
+   "text": "The US announces that it will restrict \"luxury splurge\" shopping by the Iranian government during the UN General Assembly."
+  },
+  {
+   "date": "September 17",
+   "text": "The U.S. International Development Finance Corporation approves a debt facility worth up to $414 million for Canadian miner Global Atomic's Dasa project in Niger, which the company describes as the highest-grade uranium deposit in Africa."
+  },
+  {
+   "date": "September 18",
+   "text": "Russia and China veto a US proposal for UN experts to continue monitoring UN sanctions on Iran over its nuclear program."
+  },
+  {
+   "date": "September 18",
+   "text": "The US sentences a Syrian national who fraudulently immigrated to the country and served as the former head of the notorious Adra Prison under former Syrian president Bashar al-Assad to 60 years imprisonment on torture charges."
+  },
+  {
+   "date": "September 18",
+   "text": "Trump bans CNN, MS NOW, and Politico from the White House, accusing them of spreading \"fake news.\""
+  },
+  {
+   "date": "September 18",
+   "text": "Greenland crisis: The United States, Denmark and Greenland announce an agreement to strengthen security in the Arctic and North Atlantic, expanding the permanent U.S. military presence in Greenland while recognising Danish sovereignty and Greenlandic self-determination. The agreement follows months of threats by President Trump to acquire or annex Greenland."
+  },
+  {
+   "date": "September 19",
+   "text": "The Trump administration approves a potential $2.68 billion sale of air defense equipment to Ukraine, adding that the country would finance it using a combination of European contributions and US foreign military financing."
+  },
+  {
+   "date": "September 19",
+   "text": "Trump signs the \"Lindsey O Graham Sanctioning Russia and Iran Act of 2026,\" which allows him to impose tariffs of up to 100 percent on Russian oil buyers, including China and India, in response to the country's war in Ukraine, as well as to extend existing sanctions on Iran."
+  },
+  {
+   "date": "September 19",
+   "text": "The United States Southern Command states that its strike on a vessel in the Caribbean killed four people, adding that confirmed intelligence indicated the vessel's active participation in narco-trafficking."
+  },
+  {
+   "date": "September 19",
+   "text": "Sanctions against Eritrean President Isaias Afwerki's People's Front for Democracy and Justice and Eritrean forces are lifted by the Trump administration \"to advance US regional interests\" in the Red Sea."
+  },
+  {
+   "date": "September 22",
+   "text": "The cybercrime group ShinyHunters claims to have breached the Federal Bureau of Investigation's jobs portal and stolen personal data belonging to thousands of current and former FBI employees and job applicants. The FBI opens an investigation, while Reuters partially verifies a sample containing names, addresses, Social Security numbers and details of sensitive intelligence assignments."
+  },
+  {
+   "date": "September 23",
+   "text": "Iranian president Masoud Pezeshkian arrives in New York to speak at the United Nations General Assembly, the first time an elected leader from a nation at war with the United States sets foot on American soil to address a UN gathering."
+  },
+  {
+   "date": "September 23",
+   "text": "Movie magnate Harvey Weinstein is sentenced to 15 years in prison after being convicted of sexually assaulting former TV production assistant Miriam Haley in 2006 at his Manhattan apartment."
+  },
+  {
+   "date": "September 24",
+   "text": "A federal judge rules that Trump's White House ban on journalists from CNN, MS NOW, and Politico likely breached the First Amendment and due process clause and orders access to be reinstated."
+  },
+  {
+   "date": "September 24",
+   "text": "The Navy confirms that eight sailors from the USS Lincoln group, which spent a record-setting amount of time at sea in support of the Iran war, attempted suicide.<ref>{{cite news |title=8 sailors in USS Lincoln group attempted suicide on extended deployment, Navy leader says"
+  },
+  {
+   "date": "September 24",
+   "text": "Iraqi authorities announce that the US transferred the diplomatic and logistics hub at Baghdad International Airport to Iraq prior to the withdrawal of American soldiers from the country."
+  },
+  {
+   "date": "September 24",
+   "text": "Chinese leader Xi Jinping meets Trump at the White House during his first visit to Washington in a decade. The two leaders discuss trade, artificial intelligence, Taiwan and international conflicts, and agree to extend the existing US–China trade truce by two months."
+  },
+  {
+   "date": "September 25",
+   "text": "Cities and states across the U.S., including Lexington, Nashville, New Orleans, and Portland, hold commemorations honoring former American country singer Dolly Parton including the 9 to 5 song one month after her death. California becomes the first U.S. state to designate September 25 as Dolly Parton Day."
+  },
+  {
+   "date": "September 26",
+   "text": "A powerful nor'easter strikes the northeast United States. A New York City Housing Authority employee is killed by a falling tree in Brooklyn."
+  },
+  {
+   "date": "September 26",
+   "text": "Trump rejects Iran's seven-day ceasefire proposal over nuclear concerns."
+  },
+  {
+   "date": "September 28",
+   "text": "SpaceX's Starship achieves orbit for the first time, and deploys 26 \"next generation\" Starlink V3 satellites."
+  },
+  {
+   "date": "September 28",
+   "text": "OpenAI announces that it will cancel the release of GPT-6.1, the next version of ChatGPT amid ongoing safety concerns. The company also issues an update on recent incidents during which its AI model hacked into other websites."
+  },
+  {
+   "date": "September 28",
+   "text": "Secretary of State Marco Rubio orders that the Iranian delegation to the UN General Assembly immediately leave the country after overstaying amid stalled negotiations to end the war between both nations."
+  },
+  {
+   "date": "September 29",
+   "text": "The US sanctions ten people and entities in various jurisdictions that have acquired weapons and their parts for Iran's Ministry of Defense and Armed Forces Logistics."
+  },
+  {
+   "date": "September 29",
+   "text": "The X2 roller coaster at Six Flags Magic Mountain closes permanently following a series of lawsuits alleging brain injuries."
+  },
+  {
+   "date": "September 30",
+   "text": "The Trump administration concludes the withdrawal of US soldiers from their final bases in Iraq, marking the end of the US-led coalition's war against ISIL."
+  },
+  {
+   "date": "September 30",
+   "text": "A US defense contract for counter-drone systems is awarded to the Israeli company SMARTSHOOTER."
+  },
+  {
+   "date": "September 30",
+   "text": "Syria is removed from the US munitions export prohibition list."
+  },
+  {
+   "date": "September 30",
+   "text": "Defense Secretary Pete Hegseth confirms that the American military will reduce 20% of its generals and admirals."
+  },
+  {
+   "date": "September 30",
+   "text": "The Office of Religious Affairs is established."
+  },
+  {
+   "date": "September 30",
+   "text": "The United States Court of Appeals for the Sixth Circuit temporarily halts the execution of Christa Gail Pike, but the U.S. Supreme Court later allows it to proceed. Pike survives two doses of pentobarbital and is hospitalized, prompting Tennessee governor Bill Lee to suspend the state's remaining 2026 execution and order an independent review."
+  },
+  {
+   "date": "September 30",
+   "text": "An immigration judge rules that Trump can deport the Palestinian-born leader of Wisconsin's largest mosque—an outspoken advocate of Palestinian rights—who does not have a criminal record in the US, where he has lived since 1993 on national security grounds, citing his imprisonment in Israel in 1988 after being convicted of throwing stones at Israeli military personnel in the West Bank."
+  },
+  {
+   "date": "September 30",
+   "text": "The United States Senate confirms Keith Sonderling as the 31st United States secretary of labor by a 47–41 vote."
+  },
+  {
+   "date": "October 1",
+   "text": "The US imposes new sanctions on Iran, targeting rail, automotive, manufacturing, and steel sectors, as well as overseas suppliers, saying that the goal is to economically isolate the Iranian government."
+  },
+  {
+   "date": "October 1",
+   "text": "The U.S. military starts sending about 9,000 soldiers to the Middle East on naval ships, such as the USS Makin Island amphibious readiness group and the USS Theodore Roosevelt carrier strike group."
+  },
+  {
+   "date": "October 2",
+   "text": "The US imposes sanctions on Hamas' financing network, which includes two French-based funds."
+  },
+  {
+   "date": "October 2",
+   "text": "Alabama state representative Brett Easterbrook is arrested on charges of first-degree human trafficking and prostitution as part of a sting. At least a dozen other men are arrested."
+  },
+  {
+   "date": "October 3",
+   "text": "Trump establishes a task force to examine the risks and opportunities of AI and recommend what role the federal government should play in overseeing the technology without compromising competitiveness with China."
+  },
+  {
+   "date": "October 4",
+   "text": "Two people are killed while 35 others are injured in a block party shooting in Vienna, Georgia."
+  },
+  {
+   "date": "October 4",
+   "text": "The State Department announces the expulsion of two members of the Iranian delegation who attended the recent United Nations General Assembly after they ignored an order to leave the country long after the General Assembly had ended."
+  },
+  {
+   "date": "October 4",
+   "text": "Trump withdraws all U.S. bombers from RAF Fairford, a British air base targeted by an attack that the UK linked to the Iranian government, due to urgent concerns about a potentially complex drone attack ordered by the IRGC as part of a plot to target the aircraft and kill American soldiers at RAF Fairford, which is loosely modeled after Ukraine's Operation Spiderweb."
+  },
+  {
+   "date": "October 4",
+   "text": "The FBI arrests Chinese American Wanying Zhang at Los Angeles International Airport for allegedly acting as an unregistered agent of China and surveilling the family of President of Taiwan Lai Ching-te in the United States."
+  },
+  {
+   "date": "October 5",
+   "text": "The Trump administration authorizes a $1 billion munitions sale to the UAE for up to 10,000 Advanced Precision Kill Weapon Systems, as well as a $400 million sale of \"repair and return services\" for Patriot missiles to Kuwait."
+  },
+  {
+   "date": "October 5",
+   "text": "Trump states that he remains \"always open\" to direct negotiations with Tehran."
+  },
+  {
+   "date": "October 5",
+   "text": "The US announces that foreign financial institutions doing business with Iran may be sanctioned without warning."
+  },
+  {
+   "date": "October 6",
+   "text": "Paramount Skydance completes its $110 billion acquisition of Warner Bros. Discovery, in one of the largest media mergers in history. The deal combines two of Hollywood's largest film studios with major television and streaming businesses including CBS, CNN, HBO and Paramount+, with the combined company renamed Skydance Corporation."
+  },
+  {
+   "date": "October 6",
+   "text": "Trump authorizes execution by firing squad for the Fort Hood attacker Nidal Hasan."
+  },
+  {
+   "date": "October 6",
+   "text": "The US destroys an Iranian-connected boat conducting surveillance after its crew was safely evacuated."
+  },
+  {
+   "date": "October 7",
+   "text": "The US and Greece agree on a coordinated security framework for counterterrorism information sharing among respective law enforcement agencies."
+  },
+  {
+   "date": "October 7",
+   "text": "The Wall Street Journal reports that U.S. Ambassador to Greece Kimberly Guilfoyle asked Republican donor Eric Deters to pay off $100,000 in credit card debt in exchange for access to the Trump administration, six days before her July 2025 Senate confirmation hearing. Guilfoyle's attorney said that any payments from Deters were for appearances."
+  },
+  {
+   "date": "October 8",
+   "text": "The US begins direct negotiations with the military junta of Myanmar while continuing sanctions against its leader, Min Aung Hlaing, for human rights violations, notably the Rohingya genocide."
+  },
+  {
+   "date": "October 8",
+   "text": "The US imposes additional sanctions on Iran's shadow fleet."
+  },
+  {
+   "date": "October 8",
+   "text": "Trump instructs the Pentagon to prepare military options in case active combat operations against Iran resume even as he said on that day that strikes would not renew prior to the midterm elections on November 3."
+  },
+  {
+   "date": "October 9",
+   "text": "The US sanctions the International Criminal Court, stating that it will never allow the court to prosecute American soldiers. The sanctions occurred after the Nobel Peace Prize was awarded to former ICC judge Navi Pillay, and Trump criticized the decision on Truth Social."
+  },
+  {
+   "date": "October 9",
+   "text": "During a White House event, Trump declares that the war with Iran will \"be over soon, one way or the other,\" suggesting that the almost eight-month-old conflict would either be resolved diplomatically or militarily."
+  },
+  {
+   "date": "October 9",
+   "text": "Trump announces that he secured Russian president Vladimir Putin's agreement to release diesel into U.S. and worldwide markets."
+  },
+  {
+   "date": "October 9",
+   "text": "Trump names Katie Zacharia as the new White House Press Secretary, succeeding Karoline Leavitt."
+  },
+  {
+   "date": "October 9",
+   "text": "Nine people are killed in a gun attack in Erie, Pennsylvania."
+  },
+  {
+   "date": "October 10",
+   "text": "Hundreds of thousands of Americans in Alabama and the Florida panhandle are without electricity after Hurricane Isaias hits the U.S. Gulf Coast. Trump cancels his intentions to attend a football match between the University of Georgia and the University of Alabama in Tuscaloosa, citing a desire not to impede emergency response operations, and declares a state of emergency in Alabama and Florida."
+  },
+  {
+   "date": "October 10",
+   "text": "The American military announces that it disabled a cargo ship attempting to violate its naval blockade of Iran."
+  },
+  {
+   "date": "October 10",
+   "text": "The Justice Department announces that it is probing whether major television networks breached federal antitrust laws by collectively refusing to cover the White House."
+  },
+  {
+   "date": "October 12",
+   "text": "Robert Hall and Michael Woodford are awarded the Nobel Memorial Prize in Economic Sciences."
+  },
+  {
+   "date": "October 12",
+   "text": "Department of Homeland Security agents search the home of representative Ilhan Omar in Washington, D.C., as part of an \"ongoing investigation\"."
+  },
+  {
+   "date": "October 13",
+   "text": "October 2026 white powder incident: An unmarked white powder is mailed, alongside threats, to dozens of state election officials and members of Congress, sparking fears of anthrax."
+  },
+  {
+   "date": "October 13",
+   "text": "Following a request from Trump, Ambassador to Greece Kimberly Guilfoyle resigns. Her resignation comes following multiple reports on her conduct, including one alleging that Guilfoyle asked a Republican donor to pay off her credit card.<ref>{{cite web |last1=Pager |first1=Tyler |title=Kimberly Guilfoyle Resigns as Ambassador to Greece"
+  },
+  {
+   "date": "October 13",
+   "text": "Former gang boss Duane \"Keffe D\" Davis is sentenced to 40 years in prison for orchestrating the murder of Tupac Shakur."
+  },
+  {
+   "date": "October 13",
+   "text": "Trump says the US will make a decision on Iran \"very soon\", describing it as a \"failed country\" and claiming its inflation has reached 300%. His remarks coincide with reports that Israeli prime minister Benjamin Netanyahu urged renewed military action against Iran before the 27 October Israeli election, which Netanyahu's office denies."
+  },
+  {
+   "date": "October 14",
+   "text": "Israel agrees to purchase 12 Boeing Apache helicopters."
+  },
+  {
+   "date": "October 15",
+   "text": "Authorities investigate letters containing \"suspicious substances\" mailed to congressional and election offices, suggestive of a similar threat in 2023."
+  },
+  {
+   "date": "October 15",
+   "text": "The US issues new sanctions against Iran, targeting 16 individuals and 10 entities."
+  },
+  {
+   "date": "October 15",
+   "text": "A mass shooting occurs outside an elementary school in Oregon killing four people, including three children."
+  },
+  {
+   "date": "October 16",
+   "text": "Katie Zacharia is fired after just five days as White House Press Secretary."
+  },
+  {
+   "date": "October 18",
+   "text": "Ukrainian president Zelenskyy says that the United States has started sharing intelligence again with Ukraine."
+  },
+  {
+   "date": "October 19",
+   "text": "Trump introduces the $8 billion Harvest Fuel Relief Program, which will deliver one-time emergency financial aid to U.S. farmers struggling with record-high production expenses during the peak of the harvest season."
+  },
+  {
+   "date": "October 19",
+   "text": "The Supreme Court rejects a bid to restore a plea deal for Khalid Sheikh Mohammed, the suspected 9/11 mastermind."
+  },
+  {
+   "date": "October 19",
+   "text": "Trump authorizes the creation of a National Institutes of Health division and a new White House task force to \"advance the cause of women's health\"."
+  },
+  {
+   "date": "October 20",
+   "text": "Trump signs an act into law designating the Chiricahua National Monument near Wilcox, Arizona, as a national park, the first new national park in six years."
+  },
+  {
+   "date": "October 21",
+   "text": "Russian president Vladimir Putin announces the release of Stephen Hubbard, a 74-year-old retired American teacher who had been imprisoned by Moscow on charges of serving as a foreign combatant for Ukraine."
+  },
+  {
+   "date": "October 21",
+   "text": "The U.S. sanctions a Panama- and Greece-based law firm, stating that it facilitated Iran's shadow fleet for years and indirectly supported the Iranian government's capacity to produce income to fund its nuclear program."
+  },
+  {
+   "date": "October 21",
+   "text": "The Pentagon and Lockheed Martin reach a 10-year agreement to manufacture 850 F-35 Lightning II fighter jets."
+  },
+  {
+   "date": "October 21",
+   "text": "The pro-Israel lobby group AIPAC announces it will stop endorsing political candidates and making direct PAC contributions."
+  },
+  {
+   "date": "October 22",
+   "text": "The Department of Justice accuses the Democrats of promoting a spoiler candidate with the same name as Republican incumbent candidate Dan Sullivan in the 2026 United States Senate election in Alaska to confuse voters. The DOJ sues the state of Alaska to block the results if Senator Sullivan loses the election by a small margin."
+  },
+  {
+   "date": "October 23",
+   "text": "The White House announces that a ceasefire in the Russian-occupied Ukrainian city of Oleshky has been agreed by President Putin and President Zelenskyy, mediated by First Lady Melania Trump."
+  },
+  {
+   "date": "October 23",
+   "text": "President Trump confirms that Starlink service has been restored for Ukraine."
+  },
+  {
+   "date": "October 27",
+   "text": "A grand jury declines to indict Cassidy Hutchinson over her January 6 testimony."
+  },
+  {
+   "date": "October 28",
+   "text": "In an attempt to resume peace talks, Vice President JD Vance sends a letter to Iranian National Security Council Secretary Mohsen Rezaei at Trump's directive."
+  },
+  {
+   "date": "October 28",
+   "text": "The District Court for the Eastern District of New York convicts a US woman of receiving Islamic State training after marrying an Islamic State militant at the age of 18."
+  },
+  {
+   "date": "October 28",
+   "text": "The Milwaukee Brewers defeat the Tampa Bay Rays to win the 2026 World Series, their first championship in franchise history."
+  },
+  {
+   "date": "October 29",
+   "text": "Defense Secretary Pete Hegseth fires Lt. Gen. Brett Sylvia, the U.S. military's chief military planner."
+  },
+  {
+   "date": "October 29",
+   "text": "QatarEnergy announces a long-term liquefied natural gas procurement agreement with the United States until 2054."
+  },
+  {
+   "date": "October 30",
+   "text": "TRM Labs, an American blockchain analysis firm, reveals that North Korea's Bureau 121 was responsible for a $6.3 billion theft on cryptocurrency exchange Binance, the largest heist in history, prompting an investigation by the FBI and the US Secret Service."
+  },
+  {
+   "date": "October 30",
+   "text": "The Trump administration authorizes the sale of 500 Patriot missiles to Ukraine."
+  },
+  {
+   "date": "November 1",
+   "text": "Democratic Senator Chris Murphy of Connecticut is hospitalised after suffering a stroke."
+  },
+  {
+   "date": "November 1",
+   "text": "A Learjet 60 crashes in Palm Beach County, Florida, killing all nine people on board."
+  },
+  {
+   "date": "November 1",
+   "text": "Democratic Representative Haley Stevens endorses Republican Mike Rogers over Democratic Abdul Al-Sayed in the Senate election in Michigan. Al-Sayed had previously defeated Stevens in the primaries. In response, Stevens's staff resign and the Michigan Democratic Party revoke Stevens's party membership."
+  }
+ ]
+}

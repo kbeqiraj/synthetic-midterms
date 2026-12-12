@@ -1,0 +1,9 @@
+survey/
+cache/
+.env
+__pycache__/
+.venv/
+.DS_Store
+.Rhistory
+nc_voter_history/
+early_vote_files/

@@ -1,0 +1,16 @@
+{
+ "source": "Gallup, presidential job approval before each midterm. 1982 to 2014 from Gallup's table of 12 September 2018; 2018 and 2022 from Gallup's final reading before each election.",
+ "approval": {
+  "1982": 42,
+  "1986": 63,
+  "1990": 58,
+  "1994": 46,
+  "1998": 66,
+  "2002": 63,
+  "2006": 38,
+  "2010": 45,
+  "2014": 44,
+  "2018": 41,
+  "2022": 40
+ }
+}

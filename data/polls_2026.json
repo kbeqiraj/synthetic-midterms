@@ -1,0 +1,34 @@
+{
+ "generic_ballot_two_party_margin": 9.106,
+ "per_aggregator_two_party": {
+  "Decision Desk HQ": 9.519,
+  "FiftyPlusOne": 8.958,
+  "NBC News": 8.333,
+  "RealClearPolitics": 9.359,
+  "Silver Bulletin": 9.362
+ },
+ "raw_R_D_percent": {
+  "Decision Desk HQ": [
+   42.3,
+   51.2
+  ],
+  "FiftyPlusOne": [
+   43.7,
+   52.3
+  ],
+  "NBC News": [
+   44.0,
+   52.0
+  ],
+  "RealClearPolitics": [
+   43.1,
+   52.0
+  ],
+  "Silver Bulletin": [
+   42.6,
+   51.4
+  ]
+ },
+ "source": "English Wikipedia '2026 United States House of Representatives elections', section 'Generic congressional ballot aggregate polls', revision 1383470484 (2026-11-02T21:30:26Z), all aggregators updated November 1, 2026",
+ "rule": "Average over the five trackers of 100 x (D - R) / (D + R)"
+}

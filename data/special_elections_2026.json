@@ -1,0 +1,167 @@
+{
+ "rules": "Special elections for Congress from 20 January 2025 to 31 October 2026, plus the 2025 Virginia and New Jersey governor races. Same rules as special_elections.json. Every number comes from the Wikipedia version that was live before 3 November 2026; version ids are stored with each race. Baselines are the 2024 presidential vote by district from '2024 United States presidential election in <state>'.",
+ "swings": [
+  {
+   "race": "FL-1",
+   "date": "2025-04-01",
+   "deciding_round": "general",
+   "dem": 72375,
+   "rep": 97370,
+   "total": 171248,
+   "special_margin": -14.6,
+   "pres_2024_margin": -37.2,
+   "swing": 22.6,
+   "article_revid": 1382481054,
+   "baseline_revid": 1382617241,
+   "note": ""
+  },
+  {
+   "race": "FL-6",
+   "date": "2025-04-01",
+   "deciding_round": "general",
+   "dem": 83580,
+   "rep": 110980,
+   "total": 195800,
+   "special_margin": -13.99,
+   "pres_2024_margin": -30.09,
+   "swing": 16.1,
+   "article_revid": 1382481060,
+   "baseline_revid": 1382617241,
+   "note": "results box mis-titled 'Florida's 1st' in the article"
+  },
+  {
+   "race": "VA-11",
+   "date": "2025-09-09",
+   "deciding_round": "general",
+   "dem": 113596,
+   "rep": 37297,
+   "total": 151180,
+   "special_margin": 50.47,
+   "pres_2024_margin": 34.0,
+   "swing": 16.47,
+   "article_revid": 1382658558,
+   "baseline_revid": 1382658390,
+   "note": "baseline in whole percents"
+  },
+  {
+   "race": "AZ-7",
+   "date": "2025-09-23",
+   "deciding_round": "general",
+   "dem": 70149,
+   "rep": 29958,
+   "total": 101776,
+   "special_margin": 39.49,
+   "pres_2024_margin": 22.13,
+   "swing": 17.36,
+   "article_revid": 1382397654,
+   "baseline_revid": 1382397570,
+   "note": "party sums include write-ins"
+  },
+  {
+   "race": "TN-7",
+   "date": "2025-12-02",
+   "deciding_round": "general",
+   "dem": 81109,
+   "rep": 97034,
+   "total": 180012,
+   "special_margin": -8.85,
+   "pres_2024_margin": -22.14,
+   "swing": 13.29,
+   "article_revid": 1382632956,
+   "baseline_revid": 1382632885,
+   "note": ""
+  },
+  {
+   "race": "GA-14",
+   "date": "2026-04-07",
+   "deciding_round": "runoff",
+   "dem": 57097,
+   "rep": 72338,
+   "total": 129435,
+   "special_margin": -11.78,
+   "pres_2024_margin": -36.79,
+   "swing": 25.01,
+   "article_revid": 1382487772,
+   "baseline_revid": 1382487529,
+   "note": "first round 2026-03-10 all-party; runoff D v R decides"
+  },
+  {
+   "race": "NJ-11",
+   "date": "2026-04-16",
+   "deciding_round": "general",
+   "dem": 81825,
+   "rep": 53520,
+   "total": 135970,
+   "special_margin": 20.82,
+   "pres_2024_margin": 8.72,
+   "swing": 12.1,
+   "article_revid": 1382576778,
+   "baseline_revid": 1382576664,
+   "note": ""
+  },
+  {
+   "race": "CA-1",
+   "date": "2026-06-02",
+   "deciding_round": "single all-party round",
+   "dem": 71160,
+   "rep": 125974,
+   "total": 198942,
+   "special_margin": -27.55,
+   "pres_2024_margin": -25.0,
+   "swing": -2.55,
+   "article_revid": 1382413734,
+   "baseline_revid": 1382413397,
+   "note": "won outright in the all-party round; party sums"
+  },
+  {
+   "race": "VA governor 2025",
+   "date": "2025-11-04",
+   "gov_margin": 15.36,
+   "pres_2024_margin": 5.78,
+   "swing": 9.58,
+   "article_revid": 1382658487,
+   "baseline_revid": 1382658390
+  },
+  {
+   "race": "NJ governor 2025",
+   "date": "2025-11-04",
+   "gov_margin": 14.36,
+   "pres_2024_margin": 5.91,
+   "swing": 8.45,
+   "article_revid": 1382576741,
+   "baseline_revid": 1382576664
+  }
+ ],
+ "excluded": [
+  {
+   "race": "TX-18",
+   "date": "2026-01-31",
+   "reason": "Democrat v Democrat runoff (first round 2025-11-04)"
+  },
+  {
+   "race": "CA-14",
+   "date": "2026-08-18",
+   "reason": "Democrat v Democrat runoff (first round 2026-06-16)"
+  },
+  {
+   "race": "GA-13",
+   "date": "2026-08-25",
+   "reason": "Democrat v Democrat runoff (first round 2026-07-28)"
+  },
+  {
+   "race": "TX-23",
+   "date": "2026-11-03",
+   "reason": "held on general-election day"
+  },
+  {
+   "race": "FL-Sen",
+   "date": "2026-11-03",
+   "reason": "held on general-election day"
+  },
+  {
+   "race": "OH-Sen",
+   "date": "2026-11-03",
+   "reason": "held on general-election day"
+  }
+ ]
+}
