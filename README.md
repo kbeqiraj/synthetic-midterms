@@ -129,8 +129,13 @@ AI answers are not exactly repeatable, so a new run will give slightly different
 |---|---|
 | `METHODOLOGY.md` | The method, locked before the run |
 | `crowd`, `steps` | The code |
+| `tests` | Tests for the core logic. Run them with `pytest`. No AI calls and no survey file needed |
 | `data` | The inputs, including the official 2026 results used for scoring |
 | `results` | Every AI answer and every number from this run, for all the steps listed in the method |
 | `run_logs` | What each step printed, with start and end times |
 | `charts` | The two charts on this page |
 | `FINGERPRINTS.txt` | Fingerprints of every file the run used |
+
+## License
+
+The code is under the MIT license. Text taken from Wikipedia in `data` stays under CC BY-SA 4.0.
