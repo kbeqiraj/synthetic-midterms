@@ -1,0 +1,7 @@
+started 2026-12-12 05:13:54 UTC
+first 20 answers: ['{"p_vote": 85, "p_dem": 72}', '{"p_vote": 22, "p_dem": 6}', '{"p_vote": 45, "p_dem": 92}'] ... $0.0053 per answer, about $37 for the full run
+with the news: 6,000 answers; spent $32.69
+without the news: 1,000 answers; spent $35.06
+answers read: 6,000 of 6,000; refused 0
+exit code 0
+finished 2026-12-12 05:19:44 UTC

@@ -1,0 +1,78 @@
+started 2026-12-12 05:20:13 UTC
+
+SENATE (31 races)     asked    actual   full model
+  Wyoming               10   R +30.5      R +26.9
+  West Virginia         41   R +21.2      R +21.8
+  Oklahoma              61   R +18.5      R +17.7
+  Tennessee            136   R +12.4      R +17.0
+  Kentucky              86   R +12.4       R +9.3
+  Arkansas              45   R +12.1      R +10.4
+  Alabama               97    R +9.5      R +10.3
+  Florida              444    R +2.9       D +8.2
+  Louisiana             67    R +1.8       R +4.9
+  Mississippi           58    D +0.9       R +4.6
+  Iowa                  46    D +4.3       D +2.8
+  Alaska                10    D +4.5       D +2.6
+  South Carolina       121    D +4.6       D +1.2
+  Kansas                48    D +5.6       R +2.7
+  Ohio                 252    D +5.6       D +7.0
+  Maine                 37    D +5.7      D +22.1
+  Michigan             215    D +7.3      D +13.0
+  Minnesota            109   D +10.4      D +19.8
+  Texas                440   D +12.3       D +3.8
+  New Hampshire         30   D +14.0      D +35.2
+  Georgia              231   D +18.0      D +10.5
+  Oregon               100   D +20.0      D +26.7
+  North Carolina       195   D +20.1       D +6.3
+  Virginia             150   D +23.6      D +23.7
+  Illinois             250   D +26.2      D +29.3
+  New Mexico            49   D +26.6      D +26.5
+  Colorado              76   D +26.7      D +23.4
+  Delaware              29   D +27.2      D +43.2
+  New Jersey           155   D +28.7      D +24.4
+  Massachusetts        109   D +33.5      D +43.7
+  Rhode Island          27   D +39.0      D +45.1
+
+GOVERNOR (33 races)     asked    actual   full model
+  Idaho                 29   R +27.7      R +22.9
+  South Dakota          11   R +27.0      R +10.9
+  Arkansas              45   R +16.5      R +10.4
+  Nebraska              38    R +8.1       R +6.1
+  Vermont                7    R +6.7      D +54.1
+  Oklahoma              61    R +6.1      R +17.7
+  South Carolina       121    R +4.6       D +1.2
+  New Hampshire         30    R +4.4      D +35.2
+  Alabama               97    R +3.9      R +10.3
+  Tennessee            136    R +2.8      R +17.0
+  Florida              444    R +1.3       D +8.2
+  Kansas                48    D +1.0       R +2.7
+  Texas                440    D +7.2       D +3.8
+  Nevada                71    D +7.9      D +13.4
+  Wisconsin            123    D +8.0      D +16.2
+  Ohio                 252    D +8.6       D +7.0
+  Georgia              231    D +8.6      D +10.5
+  Oregon               100    D +9.7      D +26.7
+  Michigan             215   D +11.1      D +13.0
+  Iowa                  46   D +11.1       D +2.8
+  Minnesota            109   D +13.1      D +19.8
+  Arizona              160   D +13.4       D +5.2
+  New Mexico            49   D +14.8      D +26.5
+  Maine                 37   D +18.0      D +22.1
+  Connecticut           56   D +19.2      D +32.0
+  New York             338   D +19.8      D +35.6
+  Pennsylvania         321   D +22.8      D +14.7
+  Illinois             250   D +25.9      D +29.3
+  Massachusetts        109   D +29.0      D +43.7
+  Colorado              76   D +29.6      D +23.4
+  California           498   D +31.4      D +36.7
+  Maryland              98   D +36.6      D +44.5
+  Hawaii                22   D +45.2      D +47.7
+
+SUMMARY (points; miss = model minus actual)
+  Senate                         31 races   before adding back: mean miss  -3.6, average size  7.2   full model: mean miss  +1.6, average size  5.9   right winner 90%
+  Governor                       33 races   before adding back: mean miss  +0.6, average size  9.1   full model: mean miss  +5.8, average size 10.2   right winner 85%
+  Both                           64 races   before adding back: mean miss  -1.4, average size  8.2   full model: mean miss  +3.8, average size  8.1   right winner 88%
+  States with 100+ voters asked  30 races   before adding back: mean miss  -3.2, average size  7.1   full model: mean miss  +2.0, average size  7.2   right winner 90%
+  how well the order of states matches (correlation): 0.81
+exit code 0
+finished 2026-12-12 05:20:15 UTC

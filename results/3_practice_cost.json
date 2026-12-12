@@ -1,0 +1,10 @@
+{
+ "cost_usd": 4.331,
+ "usage": {
+  "calls": 957,
+  "input": 279982,
+  "output": 28520,
+  "cache_read": 13205643,
+  "cache_write": 0
+ }
+}

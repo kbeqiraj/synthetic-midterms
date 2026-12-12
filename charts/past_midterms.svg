@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="t d">
+<title id="t">How far off, in points: this model against the polls</title>
+<desc id="d">2010: this model missed by 1.4, the polls by 3.3. 2014: this model missed by 0.9, the polls by 3.3. 2018: this model missed by 0.8, the polls by 0.8. 2022: this model missed by 1.3, the polls by 0.1. 2026: this model missed by 0.6, the polls by 5.3.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", sans-serif} .surface{fill:#ffffff;stroke:rgba(11,11,11,0.10)} .ink{fill:#191919} .ink2{fill:#666666} .accent{fill:#257de0} .muted{fill:#a8a8a8} .base{stroke:#c2c2c2} .ref{stroke:#666666} @media (prefers-color-scheme: dark){ .surface{fill:#191919;stroke:rgba(255,255,255,0.10)} .ink{fill:#efefef} .ink2{fill:#9c9c9c} .accent{fill:#338ced} .muted{fill:#636363} .base{stroke:#474747} .ref{stroke:#9c9c9c} }</style>
+<rect class="surface" x="0.5" y="0.5" width="759" height="329" rx="8" stroke-width="1"/>
+<text class="ink" x="24" y="36" font-size="16" font-weight="600">How far off, in points: this model against the polls</text>
+<rect class="accent" x="24" y="52" width="12" height="12" rx="2"/><text class="ink2" x="42" y="63" font-size="13">This model</text>
+<rect class="muted" x="128" y="52" width="12" height="12" rx="2"/><text class="ink2" x="146" y="63" font-size="13">Polls</text>
+<text class="ink2" x="720" y="63" font-size="13" text-anchor="end">A shorter bar is closer to the real result</text>
+<path class="accent" d="M83.0,268.0 v-35.6 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v35.6 z"/>
+<text class="ink" x="95.0" y="221.4" font-size="13" text-anchor="middle">1.4</text>
+<path class="muted" d="M109.0,268.0 v-91.8 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v91.8 z"/>
+<text class="ink" x="121.0" y="165.2" font-size="13" text-anchor="middle">3.3</text>
+<text class="ink2" x="108.0" y="292" font-size="14" text-anchor="middle">2010</text>
+<path class="accent" d="M219.0,268.0 v-20.5 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v20.5 z"/>
+<text class="ink" x="231.0" y="236.5" font-size="13" text-anchor="middle">0.9</text>
+<path class="muted" d="M245.0,268.0 v-92.0 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v92.0 z"/>
+<text class="ink" x="257.0" y="165.0" font-size="13" text-anchor="middle">3.3</text>
+<text class="ink2" x="244.0" y="292" font-size="14" text-anchor="middle">2014</text>
+<path class="accent" d="M355.0,268.0 v-19.6 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v19.6 z"/>
+<text class="ink" x="367.0" y="237.4" font-size="13" text-anchor="middle">0.8</text>
+<path class="muted" d="M381.0,268.0 v-19.8 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v19.8 z"/>
+<text class="ink" x="393.0" y="237.2" font-size="13" text-anchor="middle">0.8</text>
+<text class="ink2" x="380.0" y="292" font-size="14" text-anchor="middle">2018</text>
+<path class="accent" d="M491.0,268.0 v-34.3 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v34.3 z"/>
+<text class="ink" x="503.0" y="222.7" font-size="13" text-anchor="middle">1.3</text>
+<path class="muted" d="M517.0,268.0 v-0.0 a2.8989489844336243,2.8989489844336243 0 0 1 2.8989489844336243,-2.8989489844336243 h18.2 a2.8989489844336243,2.8989489844336243 0 0 1 2.8989489844336243,2.8989489844336243 v0.0 z"/>
+<text class="ink" x="529.0" y="258.1" font-size="13" text-anchor="middle">0.1</text>
+<text class="ink2" x="516.0" y="292" font-size="14" text-anchor="middle">2022</text>
+<path class="accent" d="M627.0,268.0 v-14.2 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v14.2 z"/>
+<text class="ink" x="639.0" y="242.8" font-size="13" text-anchor="middle" font-weight="600">0.6</text>
+<path class="muted" d="M653.0,268.0 v-148.0 a4,4 0 0 1 4,-4 h16.0 a4,4 0 0 1 4,4 v148.0 z"/>
+<text class="ink" x="665.0" y="109.0" font-size="13" text-anchor="middle" font-weight="600">5.3</text>
+<text class="ink" x="652.0" y="292" font-size="14" text-anchor="middle" font-weight="600">2026</text>
+<line class="base" x1="40" y1="268" x2="720" y2="268" stroke-width="1"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+ "what": "turnout among people who voted Democratic for president four years before, divided by turnout among people who voted Republican",
+ "source": "Cooperative Election Study, turnout checked against official records",
+ "balance": {
+  "2012": 0.9398379186747224,
+  "2016": 0.9024944791261981,
+  "2020": 1.0098342181106947,
+  "2024": 0.9973708032730072
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "real_balance": {
+  "2010": 0.8191977592066044,
+  "2014": 0.8695715970125649,
+  "2018": 0.9786805698908284,
+  "2022": 0.9375165254359329
+ },
+ "rules": {
+  "nc_history": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "target": 0.856907734236192,
+     "actual": 0.8695715970125649,
+     "miss_percent": -1.4563335347980377
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_nc_early_vote": 0.9099925144798542,
+     "target": 1.0053394312421913,
+     "actual": 0.9786805698908284,
+     "miss_percent": 2.7239593971234877
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_nc_early_vote": 0.9523418972011628,
+     "target": 0.9235446069023099,
+     "actual": 0.9375165254359329,
+     "miss_percent": -1.4903117069991145
+    }
+   },
+   "average_miss_percent": 1.89020154630688
+  },
+  "states_alone": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8848087952309983,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OR"
+     ],
+     "target": 0.8848087952309983,
+     "actual": 0.8695715970125649,
+     "miss_percent": 1.752264939515169
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.9910059006565901,
+     "states": [
+      "CA",
+      "CO",
+      "FL",
+      "IA",
+      "MD",
+      "NC",
+      "NV",
+      "OR"
+     ],
+     "target": 0.9910059006565901,
+     "actual": 0.9786805698908284,
+     "miss_percent": 1.2593823914514468
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 0.9724703233860985,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "MD",
+      "NC",
+      "OK",
+      "OR"
+     ],
+     "target": 0.9724703233860985,
+     "actual": 0.9375165254359329,
+     "miss_percent": 3.7283393947549426
+    }
+   },
+   "average_miss_percent": 2.246662241907186
+  },
+  "states_mean": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8848087952309983,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OR"
+     ],
+     "target": 0.8707465187720532,
+     "actual": 0.8695715970125649,
+     "miss_percent": 0.13511501106115986
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.9910059006565901,
+     "states": [
+      "CA",
+      "CO",
+      "FL",
+      "IA",
+      "MD",
+      "NC",
+      "NV",
+      "OR"
+     ],
+     "target": 1.0491363317240163,
+     "actual": 0.9786805698908284,
+     "miss_percent": 7.199055953572997
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 0.9724703233860985,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "MD",
+      "NC",
+      "OK",
+      "OR"
+     ],
+     "target": 0.9332534616934943,
+     "actual": 0.9375165254359329,
+     "miss_percent": -0.4547187838055744
+    }
+   },
+   "average_miss_percent": 2.5962965828132436
+  },
+  "states_median": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8513100927333719,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OR"
+     ],
+     "target": 0.8541043277589432,
+     "actual": 0.8695715970125649,
+     "miss_percent": -1.778722914451203
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.9941353123827776,
+     "states": [
+      "CA",
+      "CO",
+      "FL",
+      "IA",
+      "MD",
+      "NC",
+      "NV",
+      "OR"
+     ],
+     "target": 1.050791514454983,
+     "actual": 0.9786805698908284,
+     "miss_percent": 7.368179851797674
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 0.965816968950372,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "MD",
+      "NC",
+      "OK",
+      "OR"
+     ],
+     "target": 0.9300554602289197,
+     "actual": 0.9375165254359329,
+     "miss_percent": -0.7958329271629538
+    }
+   },
+   "average_miss_percent": 3.3142452311372765
+  },
+  "all_years_alone": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8848087952309984,
+     "anchored_on": [
+      2010
+     ],
+     "target": 0.8848087952309984,
+     "actual": 0.8695715970125649,
+     "miss_percent": 1.7522649395151912
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.9961610413240815,
+     "anchored_on": [
+      2010,
+      2014
+     ],
+     "target": 0.9961610413240815,
+     "actual": 0.9786805698908284,
+     "miss_percent": 1.7861263389752358
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 1.0270798579742462,
+     "anchored_on": [
+      2010,
+      2014,
+      2018
+     ],
+     "target": 1.0270798579742462,
+     "actual": 0.9375165254359329,
+     "miss_percent": 9.553253740958588
+    }
+   },
+   "average_miss_percent": 4.363881673149671
+  },
+  "all_years": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8848087952309984,
+     "anchored_on": [
+      2010
+     ],
+     "target": 0.8707465187720532,
+     "actual": 0.8695715970125649,
+     "miss_percent": 0.13511501106115986
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.9961610413240815,
+     "anchored_on": [
+      2010,
+      2014
+     ],
+     "target": 1.0518615576867183,
+     "actual": 0.9786805698908284,
+     "miss_percent": 7.477515141028412
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 1.0270798579742462,
+     "anchored_on": [
+      2010,
+      2014,
+      2018
+     ],
+     "target": 0.9590992187446004,
+     "actual": 0.9375165254359329,
+     "miss_percent": 2.302113373268999
+    }
+   },
+   "average_miss_percent": 3.304914508452857
+  },
+  "since_president_alone": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8217517214506903,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OR"
+     ],
+     "learned_on": [
+      2018,
+      2022
+     ],
+     "target": 0.8217517214506903,
+     "actual": 0.8695715970125649,
+     "miss_percent": -5.499245344047687
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.8791629671470124,
+     "states": [
+      "CA",
+      "CO",
+      "FL",
+      "IA",
+      "NC",
+      "NV",
+      "OR"
+     ],
+     "learned_on": [
+      2014,
+      2022
+     ],
+     "target": 0.8791629671470124,
+     "actual": 0.9786805698908284,
+     "miss_percent": -10.168547921097193
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 1.1043716135763149,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OK",
+      "OR",
+      "PA"
+     ],
+     "learned_on": [
+      2014,
+      2018
+     ],
+     "target": 1.1043716135763149,
+     "actual": 0.9375165254359329,
+     "miss_percent": 17.79756234833263
+    }
+   },
+   "average_miss_percent": 11.155118537825837
+  },
+  "since_president": {
+   "by_year": {
+    "2014": {
+     "from_special_elections": 0.856907734236192,
+     "from_early_vote_in_states": 0.8217517214506903,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OR"
+     ],
+     "learned_on": [
+      2018,
+      2022
+     ],
+     "target": 0.8391456403586933,
+     "actual": 0.8695715970125649,
+     "miss_percent": -3.498959344854491
+    },
+    "2018": {
+     "from_special_elections": 1.1106765780244758,
+     "from_early_vote_in_states": 0.8791629671470124,
+     "states": [
+      "CA",
+      "CO",
+      "FL",
+      "IA",
+      "NC",
+      "NV",
+      "OR"
+     ],
+     "learned_on": [
+      2014,
+      2022
+     ],
+     "target": 0.9881627982658973,
+     "actual": 0.9786805698908284,
+     "miss_percent": 0.9688787809618571
+    },
+    "2022": {
+     "from_special_elections": 0.8956181004374913,
+     "from_early_vote_in_states": 1.1043716135763149,
+     "states": [
+      "CO",
+      "FL",
+      "IA",
+      "ME",
+      "NC",
+      "OK",
+      "OR",
+      "PA"
+     ],
+     "learned_on": [
+      2014,
+      2018
+     ],
+     "target": 0.9945326574468565,
+     "actual": 0.9375165254359329,
+     "miss_percent": 6.081613546429154
+    }
+   },
+   "average_miss_percent": 3.516483890748501
+  }
+ },
+ "chosen": "nc_history"
+}

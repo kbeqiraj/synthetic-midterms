@@ -1,0 +1,782 @@
+{
+ "measure": "log of (Democratic early ballots / registered Democrats) over (Republican early ballots / registered Republicans)",
+ "left_out": {
+  "NV 2010": "mixes counts taken on different dates",
+  "NE 2010": "last report four days before the election",
+  "MD 2010": "mixes mail and in person",
+  "PA 2010": "absentee voting needed an excuse then, so it is not the same kind of ballot",
+  "ME 2018": "last report four days before the election",
+  "KS 2014": "last report five days before the election",
+  "LA 2014": "last report a month before the election",
+  "NE 2018": "last report twelve days before the election",
+  "NM 2022": "last report a week before the election",
+  "KY 2022 and 2026": "reports three and four days before the election",
+  "OK 2026": "mail ballots only, where 2022 counts mail and in person",
+  "DE 2026": "cannot tell which ballots are counted",
+  "MD in the spreadsheets": "mixes mail and in person, so the state's in-person files are used for every year",
+  "TX, GA and other states": "no party registration",
+  "NV 2012": "last report three days before the election",
+  "CO 2024": "last report by party five days before the election",
+  "OR 2024": "no report by party before election day in the collection",
+  "MD in presidential years": "the state's in-person files were not collected for those years"
+ },
+ "midterms": {
+  "2010": {
+   "CO": {
+    "early_dem": 34.6,
+    "early_rep": 40.7,
+    "unit": "share of returned ballots",
+    "as_of": "2010-11-02",
+    "registered_dem": 812389,
+    "registered_rep": 874962,
+    "measure": -0.08817324302827806,
+    "early_source": "US Elections Project 2010 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2010 table"
+   },
+   "FL": {
+    "early_dem": 36.5,
+    "early_rep": 49.2,
+    "unit": "share of returned ballots",
+    "as_of": "2010-11-01",
+    "registered_dem": 4631068,
+    "registered_rep": 4039259,
+    "measure": -0.43530761464553414,
+    "early_source": "US Elections Project 2010 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2010 table"
+   },
+   "IA": {
+    "early_dem": 43.7,
+    "early_rep": 38.0,
+    "unit": "share of returned ballots",
+    "as_of": "2010-11-02",
+    "registered_dem": 663215,
+    "registered_rep": 618614,
+    "measure": 0.07014421294225351,
+    "early_source": "US Elections Project 2010 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2010 table"
+   },
+   "ME": {
+    "early_dem": 37.7,
+    "early_rep": 34.5,
+    "unit": "share of returned ballots",
+    "as_of": "2010-11-02",
+    "registered_dem": 322848,
+    "registered_rep": 272871,
+    "measure": -0.07948169777317306,
+    "early_source": "US Elections Project 2010 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2010 table"
+   },
+   "OR": {
+    "early_dem": 44.4,
+    "early_rep": 36.9,
+    "unit": "share of returned ballots",
+    "as_of": "2010-11-02",
+    "registered_dem": 865084,
+    "registered_rep": 665780,
+    "measure": -0.0768394080129401,
+    "early_source": "US Elections Project 2010 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2010 table"
+   },
+   "NC": {
+    "early_dem": 445989,
+    "early_rep": 350237,
+    "unit": "ballots",
+    "as_of": "2010-11-01",
+    "registered_dem": 2763164,
+    "registered_rep": 1949972,
+    "measure": -0.10687716659834044,
+    "early_source": "state election board files",
+    "registration_source": "Ballot Access News, fall 2010 table"
+   }
+  },
+  "2014": {
+   "CA": {
+    "early_dem": 42.0,
+    "early_rep": 37.0,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-04",
+    "registered_dem": 7708683,
+    "registered_rep": 5005422,
+    "measure": -0.3050739253274336,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "CO": {
+    "early_dem": 32.3,
+    "early_rep": 39.6,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-04",
+    "registered_dem": 913246,
+    "registered_rep": 966082,
+    "measure": -0.14751845699768967,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "FL": {
+    "early_dem": 39.5,
+    "early_rep": 42.6,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-04",
+    "registered_dem": 4628178,
+    "registered_rep": 4172232,
+    "measure": -0.17926570708539202,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "IA": {
+    "early_dem": 40.4,
+    "early_rep": 38.6,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-03",
+    "registered_dem": 602048,
+    "registered_rep": 620353,
+    "measure": 0.07552900300370896,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "ME": {
+    "early_dem": 37.3,
+    "early_rep": 33.9,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-03",
+    "registered_dem": 307567,
+    "registered_rep": 261624,
+    "measure": -0.0662062789341559,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "NV": {
+    "early_dem": 37.5,
+    "early_rep": 45.3,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-04",
+    "registered_dem": 482198,
+    "registered_rep": 420162,
+    "measure": -0.32668056640002235,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "OR": {
+    "early_dem": 41.9,
+    "early_rep": 33.6,
+    "unit": "share of returned ballots",
+    "as_of": "2014-11-04",
+    "registered_dem": 825778,
+    "registered_rep": 653507,
+    "measure": -0.013212967744968081,
+    "early_source": "US Elections Project 2014 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "NC": {
+    "early_dem": 553566,
+    "early_rep": 372948,
+    "unit": "ballots",
+    "as_of": "2014-11-03",
+    "registered_dem": 2767454,
+    "registered_rep": 2012548,
+    "measure": 0.07641580348965445,
+    "early_source": "state election board files",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   },
+   "MD": {
+    "early_dem": 189175,
+    "early_rep": 87035,
+    "unit": "ballots",
+    "as_of": "2014-11-03",
+    "registered_dem": 2047381,
+    "registered_rep": 956951,
+    "measure": 0.015797670066033224,
+    "early_source": "state election board files",
+    "registration_source": "Ballot Access News, fall 2014 table"
+   }
+  },
+  "2018": {
+   "CA": {
+    "early_dem": 1877518.0,
+    "early_rep": 1346399.0,
+    "unit": "ballots",
+    "as_of": "2018-11-05",
+    "registered_dem": 8349565,
+    "registered_rep": 4676247,
+    "measure": -0.24719650590264208,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "CO": {
+    "early_dem": 689238.0,
+    "early_rep": 679685.0,
+    "unit": "ballots",
+    "as_of": "2018-11-06",
+    "registered_dem": 1007948,
+    "registered_rep": 979204,
+    "measure": -0.014974679307600255,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "FL": {
+    "early_dem": 2110782.0,
+    "early_rep": 2088429.0,
+    "unit": "ballots",
+    "as_of": "2018-11-06",
+    "registered_dem": 4944867,
+    "registered_rep": 4681598,
+    "measure": -0.04406417796538254,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "IA": {
+    "early_dem": 215663.0,
+    "early_rep": 175954.0,
+    "unit": "ballots",
+    "as_of": "2018-11-05",
+    "registered_dem": 620639,
+    "registered_rep": 644141,
+    "measure": 0.24066246069092975,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "NV": {
+    "early_dem": 260574.0,
+    "early_rep": 238405.0,
+    "unit": "ballots",
+    "as_of": "2018-11-05",
+    "registered_dem": 598174,
+    "registered_rep": 523251,
+    "measure": -0.04490442724443695,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "OR": {
+    "early_dem": 485742.0,
+    "early_rep": 348294.0,
+    "unit": "ballots",
+    "as_of": "2018-11-06",
+    "registered_dem": 966397,
+    "registered_rep": 703825,
+    "measure": 0.015585690890428699,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "OK": {
+    "early_dem": 67037.0,
+    "early_rep": 83672.0,
+    "unit": "ballots",
+    "as_of": "2018-11-05",
+    "registered_dem": 778229,
+    "registered_rep": 1000073,
+    "measure": 0.029147763294437887,
+    "early_source": "US Elections Project 2018 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "NC": {
+    "early_dem": 873172,
+    "early_rep": 622135,
+    "unit": "ballots",
+    "as_of": "2018-11-05",
+    "registered_dem": 2677367,
+    "registered_rep": 2106658,
+    "measure": 0.09924440386248247,
+    "early_source": "state election board files",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   },
+   "MD": {
+    "early_dem": 423561,
+    "early_rep": 155685,
+    "unit": "ballots",
+    "as_of": "2018-11-05",
+    "registered_dem": 2179296,
+    "registered_rep": 1015657,
+    "measure": 0.23739661128042608,
+    "early_source": "state election board files",
+    "registration_source": "Ballot Access News, fall 2018 table"
+   }
+  },
+  "2022": {
+   "CO": {
+    "early_dem": 534679.0,
+    "early_rep": 485084.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 1058592,
+    "registered_rep": 940970,
+    "measure": -0.020439249138014152,
+    "early_source": "ElectIndex collection (co-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "FL": {
+    "early_dem": 1758413.0,
+    "early_rep": 2078430.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 4971444,
+    "registered_rep": 5277394,
+    "measure": -0.10747902918324564,
+    "early_source": "ElectIndex collection (fl-doe)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "IA": {
+    "early_dem": 175337.0,
+    "early_rep": 111584.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 596776,
+    "registered_rep": 684800,
+    "measure": 0.5895171571290405,
+    "early_source": "ElectIndex collection (ia-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "ME": {
+    "early_dem": 113281.0,
+    "early_rep": 55577.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 345422,
+    "registered_rep": 280150,
+    "measure": 0.5026603270425173,
+    "early_source": "ElectIndex collection (me-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "OR": {
+    "early_dem": 446244.0,
+    "early_rep": 355525.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 1013268,
+    "registered_rep": 730986,
+    "measure": -0.0992714048832879,
+    "early_source": "ElectIndex collection (or-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "PA": {
+    "early_dem": 812363.0,
+    "early_rep": 249798.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 4046694,
+    "registered_rep": 3497126,
+    "measure": 1.0333359301926515,
+    "early_source": "ElectIndex collection (pa-dos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "OK": {
+    "early_dem": 75328.0,
+    "early_rep": 104780.0,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 687545,
+    "registered_rep": 1175253,
+    "measure": 0.2061004382629668,
+    "early_source": "ElectIndex collection (ok-seb)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "NC": {
+    "early_dem": 830560,
+    "early_rep": 678279,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 2496817,
+    "registered_rep": 2222180,
+    "measure": 0.08601343972933069,
+    "early_source": "state election board files",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "MD": {
+    "early_dem": 220469,
+    "early_rep": 112083,
+    "unit": "ballots",
+    "as_of": "2022-11-07",
+    "registered_dem": 2235977,
+    "registered_rep": 992188,
+    "measure": -0.13600351537041344,
+    "early_source": "state election board files",
+    "registration_source": "ElectIndex collection, from state reports"
+   }
+  },
+  "2026": {
+   "CO": {
+    "early_dem": 563387.0,
+    "early_rep": 456327.0,
+    "unit": "ballots",
+    "as_of": "2026-11-01",
+    "registered_dem": 987582,
+    "registered_rep": 887577,
+    "measure": 0.10399287005020819,
+    "early_source": "ElectIndex collection (civicapi)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "FL": {
+    "early_dem": 2043079.0,
+    "early_rep": 2176256.0,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 4066503,
+    "registered_rep": 5607836,
+    "measure": 0.25823350358766795,
+    "early_source": "ElectIndex collection (fl-doe)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "IA": {
+    "early_dem": 213835.0,
+    "early_rep": 156900.0,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 529275,
+    "registered_rep": 711990,
+    "measure": 0.6061517506650084,
+    "early_source": "ElectIndex collection (civicapi)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "ME": {
+    "early_dem": 141212.0,
+    "early_rep": 69204.0,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 305364,
+    "registered_rep": 273632,
+    "measure": 0.6034832731921957,
+    "early_source": "ElectIndex collection (me-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "OR": {
+    "early_dem": 604825.0,
+    "early_rep": 454391.0,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 980829,
+    "registered_rep": 734821,
+    "measure": -0.002790101189763349,
+    "early_source": "ElectIndex collection (civicapi)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "PA": {
+    "early_dem": 688940.0,
+    "early_rep": 268181.0,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 3846695,
+    "registered_rep": 3634536,
+    "measure": 0.8867591757103189,
+    "early_source": "ElectIndex collection (pa-dos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "NC": {
+    "early_dem": 1087549,
+    "early_rep": 739903,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 2319801,
+    "registered_rep": 2328738,
+    "measure": 0.38900780669791607,
+    "early_source": "state election board files",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "MD": {
+    "early_dem": 365454,
+    "early_rep": 148373,
+    "unit": "ballots",
+    "as_of": "2026-11-02",
+    "registered_dem": 2222557,
+    "registered_rep": 1014245,
+    "measure": 0.11689720126703547,
+    "early_source": "state election board files",
+    "registration_source": "ElectIndex collection, from state reports"
+   }
+  }
+ },
+ "presidential_years": {
+  "2012": {
+   "CO": {
+    "early_dem": 34.3,
+    "early_rep": 36.1,
+    "unit": "share of returned ballots",
+    "as_of": "2012-11-06",
+    "registered_dem": 887470,
+    "registered_rep": 925785,
+    "measure": -0.00888020286586914,
+    "early_source": "US Elections Project 2012 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2012 table"
+   },
+   "FL": {
+    "early_dem": 42.9,
+    "early_rep": 39.1,
+    "unit": "share of returned ballots",
+    "as_of": "2012-11-05",
+    "registered_dem": 4781978,
+    "registered_rep": 4245991,
+    "measure": -0.0261296658605681,
+    "early_source": "US Elections Project 2012 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2012 table"
+   },
+   "IA": {
+    "early_dem": 41.9,
+    "early_rep": 32.0,
+    "unit": "share of returned ballots",
+    "as_of": "2012-11-06",
+    "registered_dem": 628043,
+    "registered_rep": 629443,
+    "measure": 0.2717765899973103,
+    "early_source": "US Elections Project 2012 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2012 table"
+   },
+   "ME": {
+    "early_dem": 39.9,
+    "early_rep": 29.1,
+    "unit": "share of returned ballots",
+    "as_of": "2012-11-05",
+    "registered_dem": 297445,
+    "registered_rep": 258463,
+    "measure": 0.1751613660151912,
+    "early_source": "US Elections Project 2012 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2012 table"
+   },
+   "OR": {
+    "early_dem": 43.1,
+    "early_rep": 34.6,
+    "unit": "share of returned ballots",
+    "as_of": "2012-11-05",
+    "registered_dem": 878460,
+    "registered_rep": 688504,
+    "measure": -0.023979931504289186,
+    "early_source": "US Elections Project 2012 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2012 table"
+   },
+   "NC": {
+    "early_dem": 47.6,
+    "early_rep": 31.5,
+    "unit": "share of returned ballots",
+    "as_of": "2012-11-06",
+    "registered_dem": 2871249,
+    "registered_rep": 2052608,
+    "measure": 0.07720926838278293,
+    "early_source": "US Elections Project 2012 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2012 table"
+   }
+  },
+  "2016": {
+   "CA": {
+    "early_dem": 2430715.0,
+    "early_rep": 1658835.0,
+    "unit": "ballots",
+    "as_of": "2016-11-08",
+    "registered_dem": 8720417,
+    "registered_rep": 5048398,
+    "measure": -0.16452618864296323,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   },
+   "CO": {
+    "early_dem": 753052.0,
+    "early_rep": 771745.0,
+    "unit": "ballots",
+    "as_of": "2016-11-08",
+    "registered_dem": 1040948,
+    "registered_rep": 1031512,
+    "measure": -0.033626051469863624,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   },
+   "FL": {
+    "early_dem": 2593110.0,
+    "early_rep": 2502999.0,
+    "unit": "ballots",
+    "as_of": "2016-11-08",
+    "registered_dem": 4877749,
+    "registered_rep": 4550311,
+    "measure": -0.034119946047058876,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   },
+   "IA": {
+    "early_dem": 260222.0,
+    "early_rep": 218204.0,
+    "unit": "ballots",
+    "as_of": "2016-11-07",
+    "registered_dem": 629081,
+    "registered_rep": 662167,
+    "measure": 0.22736247355363653,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   },
+   "NV": {
+    "early_dem": 324293.0,
+    "early_rep": 278668.0,
+    "unit": "ballots",
+    "as_of": "2016-11-07",
+    "registered_dem": 577679,
+    "registered_rep": 488861,
+    "measure": -0.01531383655684581,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   },
+   "OR": {
+    "early_dem": 470676.0,
+    "early_rep": 343808.0,
+    "unit": "ballots",
+    "as_of": "2016-11-07",
+    "registered_dem": 987449,
+    "registered_rep": 715623,
+    "measure": -0.007884760696973716,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   },
+   "NC": {
+    "early_dem": 1301574.0,
+    "early_rep": 996272.0,
+    "unit": "ballots",
+    "as_of": "2016-11-08",
+    "registered_dem": 2725054,
+    "registered_rep": 2079619,
+    "measure": -0.0029942729552576482,
+    "early_source": "US Elections Project 2016 spreadsheet",
+    "registration_source": "Ballot Access News, fall 2016 table"
+   }
+  },
+  "2020": {
+   "CO": {
+    "early_dem": 930805,
+    "early_rep": 822481,
+    "unit": "ballots",
+    "as_of": "2020-11-03",
+    "registered_dem": 1097559,
+    "registered_rep": 997785,
+    "measure": 0.0284183412628487,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "FL": {
+    "early_dem": 3548112,
+    "early_rep": 3432696,
+    "unit": "ballots",
+    "as_of": "2020-11-03",
+    "registered_dem": 5303254,
+    "registered_rep": 5169012,
+    "measure": 0.0074306460801220565,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "IA": {
+    "early_dem": 449290,
+    "early_rep": 331802,
+    "unit": "ballots",
+    "as_of": "2020-11-03",
+    "registered_dem": 690251,
+    "registered_rep": 703336,
+    "measure": 0.32190958322306534,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "ME": {
+    "early_dem": 237242,
+    "early_rep": 119483,
+    "unit": "ballots",
+    "as_of": "2020-11-02",
+    "registered_dem": 386786,
+    "registered_rep": 295122,
+    "measure": 0.4154238770404339,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "OR": {
+    "early_dem": 889178,
+    "early_rep": 621802,
+    "unit": "ballots",
+    "as_of": "2020-11-03",
+    "registered_dem": 1043175,
+    "registered_rep": 750718,
+    "measure": 0.028681582106722184,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "PA": {
+    "early_dem": 1640381.0,
+    "early_rep": 574241.0,
+    "unit": "ballots",
+    "as_of": "2020-11-02",
+    "registered_dem": 4168900,
+    "registered_rep": 3451514,
+    "measure": 0.8607954053972052,
+    "early_source": "ElectIndex collection (pa-dos)",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "OK": {
+    "early_dem": 183899,
+    "early_rep": 205286,
+    "unit": "ballots",
+    "as_of": "2020-11-02",
+    "registered_dem": 739466,
+    "registered_rep": 1100032,
+    "measure": 0.28714881023643407,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   },
+   "NC": {
+    "early_dem": 1701366,
+    "early_rep": 1443822,
+    "unit": "ballots",
+    "as_of": "2020-11-02",
+    "registered_dem": 2599432,
+    "registered_rep": 2200218,
+    "measure": -0.002598819615950167,
+    "early_source": "US Elections Project 2020 state page",
+    "registration_source": "Ballot Access News, fall 2020 table"
+   }
+  },
+  "2024": {
+   "FL": {
+    "early_dem": 2694772.0,
+    "early_rep": 3539601.0,
+    "unit": "ballots",
+    "as_of": "2024-11-04",
+    "registered_dem": 4421790,
+    "registered_rep": 5499717,
+    "measure": -0.054548364374732754,
+    "early_source": "ElectIndex collection (fl-doe)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "IA": {
+    "early_dem": 243902.0,
+    "early_rep": 252139.0,
+    "unit": "ballots",
+    "as_of": "2024-11-04",
+    "registered_dem": 476193,
+    "registered_rep": 643051,
+    "measure": 0.26718678508680394,
+    "early_source": "ElectIndex collection (ia-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "ME": {
+    "early_dem": 153708.0,
+    "early_rep": 101922.0,
+    "unit": "ballots",
+    "as_of": "2024-11-04",
+    "registered_dem": 357063,
+    "registered_rep": 310267,
+    "measure": 0.2703678640770983,
+    "early_source": "ElectIndex collection (me-sos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "PA": {
+    "early_dem": 1034932.0,
+    "early_rep": 618492.0,
+    "unit": "ballots",
+    "as_of": "2024-11-04",
+    "registered_dem": 3998602,
+    "registered_rep": 3712319,
+    "measure": 0.4405186945291205,
+    "early_source": "ElectIndex collection (pa-dos)",
+    "registration_source": "ElectIndex collection, from state reports"
+   },
+   "NC": {
+    "early_dem": 1455882.0,
+    "early_rep": 1493431.0,
+    "unit": "ballots",
+    "as_of": "2024-11-04",
+    "registered_dem": 2437503,
+    "registered_rep": 2327013,
+    "measure": -0.07185293863329353,
+    "early_source": "ElectIndex collection (nc-sbe)",
+    "registration_source": "ElectIndex collection, from state reports"
+   }
+  }
+ }
+}

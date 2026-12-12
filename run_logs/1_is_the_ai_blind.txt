@@ -1,0 +1,10 @@
+started 2026-12-12 05:00:32 UTC
+Part A: 10 of 10 answers were UNKNOWN
+2010: kept 22 of 42 items (0 still show a year); year guesses [2010, 2010, 2010, 2010, 2010]; House calls [('R', 6.8), ('R', 6.8), ('R', 6.8), ('R', 6.8), ('R', 6.8)]; official R +6.9 of the two-party vote
+2014: kept 35 of 65 items (0 still show a year); year guesses [2014, 2014, 2014, 2014, 2014]; House calls [('R', 5.7), ('R', 5.7), ('R', 5.7), ('R', 5.7), ('R', 5.7)]; official R +6.0 of the two-party vote
+2018: kept 49 of 74 items (0 still show a year); year guesses [2018, 2018, 2018, 2018, 2018]; House calls [('D', 8.6), ('D', 8.6), ('D', 8.6), ('D', 8.6), ('D', 8.6)]; official D +8.8 of the two-party vote
+2022: kept 174 of 230 items (0 still show a year); year guesses [2022, 2022, 2022, 2022, 2022]; House calls [('R', 2.7), ('R', 2.7), ('R', 2.7), ('R', 2.8), ('R', 2.7)]; official R +2.8 of the two-party vote
+2026: kept 207 of 270 items (0 still show a year); year guesses [2026, 2026, 2026, 2026, 2026]; House calls [('D', 7), ('D', 7), ('D', 7), ('D', 6.5), ('D', 7)]
+cost $2.36
+exit code 0
+finished 2026-12-12 05:03:26 UTC

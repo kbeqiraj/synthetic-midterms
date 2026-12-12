@@ -1,0 +1,7 @@
+started 2026-12-12 04:49:24 UTC
+2012: turnout 70.9% among people who voted Democratic in 2008, 75.4% among people who voted Republican; balance 0.940  (23,425 and 19,314 people)
+2016: turnout 61.4% among people who voted Democratic in 2012, 68.0% among people who voted Republican; balance 0.902  (28,031 and 18,157 people)
+2020: turnout 71.2% among people who voted Democratic in 2016, 70.5% among people who voted Republican; balance 1.010  (22,754 and 17,653 people)
+2024: turnout 70.4% among people who voted Democratic in 2020, 70.6% among people who voted Republican; balance 0.997  (26,942 and 19,433 people)
+exit code 0
+finished 2026-12-12 04:49:24 UTC

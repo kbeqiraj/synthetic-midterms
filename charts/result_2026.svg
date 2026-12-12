@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-labelledby="t d">
+<title id="t">Democratic lead in the 2026 national House vote, in points</title>
+<desc id="d">Democrats won by 14.4 points. This model: 15.0. Polls: 9.1. Special elections alone: 10.4. The usual midterm swing: 4.2.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", sans-serif} .surface{fill:#ffffff;stroke:rgba(11,11,11,0.10)} .ink{fill:#191919} .ink2{fill:#666666} .accent{fill:#257de0} .muted{fill:#a8a8a8} .base{stroke:#c2c2c2} .ref{stroke:#666666} @media (prefers-color-scheme: dark){ .surface{fill:#191919;stroke:rgba(255,255,255,0.10)} .ink{fill:#efefef} .ink2{fill:#9c9c9c} .accent{fill:#338ced} .muted{fill:#636363} .base{stroke:#474747} .ref{stroke:#9c9c9c} }</style>
+<rect class="surface" x="0.5" y="0.5" width="759" height="289" rx="8" stroke-width="1"/>
+<text class="ink" x="24" y="36" font-size="16" font-weight="600">Democratic lead in the 2026 national House vote, in points</text>
+<text class="ink" x="24" y="109" font-size="14" font-weight="600">This model</text>
+<path class="accent" d="M232.0,94.0 h398.4 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-398.4 z"/>
+<text class="ink" x="642.4" y="109" font-size="14" font-weight="600">15.0</text>
+<text class="ink2" x="24" y="153" font-size="14">Polls</text>
+<path class="muted" d="M232.0,138.0 h239.6 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-239.6 z"/>
+<text class="ink" x="483.6" y="153" font-size="14">9.1</text>
+<text class="ink2" x="24" y="197" font-size="14">Special elections alone</text>
+<path class="muted" d="M232.0,182.0 h274.5 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-274.5 z"/>
+<text class="ink" x="518.5" y="197" font-size="14">10.4</text>
+<text class="ink2" x="24" y="241" font-size="14">The usual midterm swing</text>
+<path class="muted" d="M232.0,226.0 h108.0 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-108.0 z"/>
+<text class="ink" x="352.0" y="241" font-size="14">4.2</text>
+<line class="base" x1="232" y1="82.0" x2="232" y2="258.0" stroke-width="1"/>
+<line class="ref" x1="617.4" y1="76.0" x2="617.4" y2="258.0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="ink2" x="617.4" y="68.0" font-size="13" text-anchor="middle">Actual result 14.4</text>
+</svg>

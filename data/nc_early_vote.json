@@ -1,0 +1,37 @@
+{
+ "source": "North Carolina State Board of Elections voter history files (voter ID numbers, no names). Early = early in person, by mail, or curbside. The same early-vote lists are published by the state before each election day. Copies dated 2016 and 2021 are from the Internet Archive's saved copies of the state's download site.",
+ "midterms": {
+  "2014": {
+   "file_dated": "2016-12-10",
+   "presidential_voters_D": 2006866,
+   "presidential_voters_R": 1493832,
+   "early_share_D": 0.2680154031210853,
+   "early_share_R": 0.2403630394850291,
+   "early_ratio": 1.1150441585998438
+  },
+  "2018": {
+   "file_dated": "2021-01-16",
+   "presidential_voters_D": 1874092,
+   "presidential_voters_R": 1571321,
+   "early_share_D": 0.4295578872328573,
+   "early_share_R": 0.36812656357294277,
+   "early_ratio": 1.166875552428702
+  },
+  "2022": {
+   "file_dated": "2026-12-06",
+   "presidential_voters_D": 1972887,
+   "presidential_voters_R": 1821684,
+   "early_share_D": 0.40280411397104854,
+   "early_share_R": 0.35474593837350493,
+   "early_ratio": 1.135472095375886
+  },
+  "2026": {
+   "file_dated": "2026-12-06",
+   "presidential_voters_D": 1804118,
+   "presidential_voters_R": 1882496,
+   "early_share_D": 0.5583631447610411,
+   "early_share_R": 0.37361354287074183,
+   "early_ratio": 1.4944938571303787
+  }
+ }
+}

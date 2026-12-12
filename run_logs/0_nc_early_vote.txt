@@ -1,0 +1,7 @@
+started 2026-12-12 04:49:19 UTC
+2014: early share D 0.268, R 0.240, ratio 1.115
+2018: early share D 0.430, R 0.368, ratio 1.167
+2022: early share D 0.403, R 0.355, ratio 1.135
+2026: early share D 0.558, R 0.374, ratio 1.494
+exit code 0
+finished 2026-12-12 04:50:42 UTC

@@ -1,0 +1,250 @@
+{
+ "actual": 14.408584107050244,
+ "rules": {
+  "nc_history": {
+   "description": "special elections averaged with North Carolina early voting (voter history)",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": -0.8558667277258367,
+    "2018": 0.8222313528583438,
+    "2022": 1.3367642907700719
+   },
+   "past_average_miss": 1.0991764455590405,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_nc_early_vote": 1.2339472664525453,
+    "target": 1.122285966392595
+   },
+   "electorate_harris_minus_trump": 3.4419175958480515,
+   "ai_voters_and_turnout": 9.841061411439178,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 15.042855198418453,
+   "miss": 0.634271091368209
+  },
+  "states_alone": {
+   "description": "early voting in many states, change since the last midterm, no special elections",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": 0.14131654143981986,
+    "2018": 0.3756989631177543,
+    "2022": 3.1154910040356154
+   },
+   "past_average_miss": 1.253587479868775,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.0775116272582597,
+    "states": [
+     "CO",
+     "FL",
+     "IA",
+     "MD",
+     "ME",
+     "NC",
+     "OR",
+     "PA"
+    ],
+    "target": 1.0775116272582597
+   },
+   "electorate_harris_minus_trump": 1.560540483605209,
+   "ai_voters_and_turnout": 8.461179135661622,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 13.662972922640897,
+   "miss": -0.7456111844093467
+  },
+  "states_mean": {
+   "description": "special elections averaged with early voting in many states (mean change since the last midterm)",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": -0.35738371399915536,
+    "2018": 2.147656630008976,
+    "2022": 1.6972058630978282
+   },
+   "past_average_miss": 1.3960224044969674,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.0775116272582597,
+    "states": [
+     "CO",
+     "FL",
+     "IA",
+     "MD",
+     "ME",
+     "NC",
+     "OR",
+     "PA"
+    ],
+    "target": 1.0487360930518395
+   },
+   "electorate_harris_minus_trump": 0.30864388446645713,
+   "ai_voters_and_turnout": 7.543675899268975,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 12.74546968624825,
+   "miss": -1.6631144208019943
+  },
+  "states_median": {
+   "description": "special elections averaged with early voting in many states (median change since the last midterm)",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": -0.9577948232353934,
+    "2018": 2.1966282389126537,
+    "2022": 1.578897560040792
+   },
+   "past_average_miss": 1.5287910082676872,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.0492825432831374,
+    "states": [
+     "CO",
+     "FL",
+     "IA",
+     "MD",
+     "ME",
+     "NC",
+     "OR",
+     "PA"
+    ],
+    "target": 1.0349073134841984
+   },
+   "electorate_harris_minus_trump": -0.305376468440767,
+   "ai_voters_and_turnout": 7.093859188648322,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 12.295652975627597,
+   "miss": -2.1129311314226467
+  },
+  "all_years_alone": {
+   "description": "early voting in many states set against every past midterm, no special elections",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": 0.14131654143983052,
+    "2018": 0.5370401171012826,
+    "2022": 4.995153338931088
+   },
+   "past_average_miss": 1.7638383520885277,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.1596012304126397,
+    "anchored_on": [
+     2010,
+     2014,
+     2018,
+     2022
+    ],
+    "target": 1.1596012304126397
+   },
+   "electorate_harris_minus_trump": 4.950985396294974,
+   "ai_voters_and_turnout": 10.948824427445771,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 16.150618214425045,
+   "miss": 1.742034107374801
+  },
+  "all_years": {
+   "description": "special elections averaged with early voting in many states set against every past midterm",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": -0.35738371399915536,
+    "2018": 2.2282450015974167,
+    "2022": 2.6385773216054083
+   },
+   "past_average_miss": 1.6515123620209726,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.1596012304126397,
+    "anchored_on": [
+     2010,
+     2014,
+     2018,
+     2022
+    ],
+    "target": 1.087951576804609
+   },
+   "electorate_harris_minus_trump": 2.0063331803439817,
+   "ai_voters_and_turnout": 8.788027564574676,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 13.989821351553951,
+   "miss": -0.41876275549629227
+  },
+  "since_president_alone": {
+   "description": "early voting in many states, change since the presidential election two years before, no special elections",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": -2.1578296975162443,
+    "2018": -3.343496454896365,
+    "2022": 7.481616568010204
+   },
+   "past_average_miss": 3.5911965328261806,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.4626468450643708,
+    "states": [
+     "FL",
+     "IA",
+     "ME",
+     "NC",
+     "PA"
+    ],
+    "learned_on": [
+     2014,
+     2018,
+     2022
+    ],
+    "target": 1.4626468450643708
+   },
+   "electorate_harris_minus_trump": 15.52251972238128,
+   "ai_voters_and_turnout": 18.735695467680873,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 23.93748925466015,
+   "miss": 9.528905147609906
+  },
+  "since_president": {
+   "description": "special elections averaged with early voting in many states (change since the presidential election two years before)",
+   "past_misses": {
+    "2010": 1.3818434108819098,
+    "2014": -1.507163611841265,
+    "2018": 0.28635787555550074,
+    "2022": 3.8878156099059344
+   },
+   "past_average_miss": 1.7657951270461525,
+   "turnout_balance_2026": {
+    "from_special_elections": 1.0207290251412047,
+    "from_early_vote_in_states": 1.4626468450643708,
+    "states": [
+     "FL",
+     "IA",
+     "ME",
+     "NC",
+     "PA"
+    ],
+    "learned_on": [
+     2014,
+     2018,
+     2022
+    ],
+    "target": 1.2218699146342928
+   },
+   "electorate_harris_minus_trump": 7.357394764022665,
+   "ai_voters_and_turnout": 12.717146267629161,
+   "shortfall_rate": 0.3758249972530363,
+   "added_back": 5.201793786979275,
+   "full_model": 17.918940054608434,
+   "miss": 3.5103559475581907
+  }
+ },
+ "states_2026": [
+  "CO",
+  "FL",
+  "IA",
+  "MD",
+  "ME",
+  "NC",
+  "OR",
+  "PA"
+ ],
+ "mean_change_2026": 0.13917522805775107
+}

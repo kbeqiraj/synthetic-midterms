@@ -1,0 +1,18 @@
+started 2026-12-12 05:03:38 UTC
+approval 36%: 600 of 600 answers read; spent $2.20
+approval 42%: 600 of 600 answers read; spent $4.37
+approval 48%: 600 of 600 answers read; spent $6.54
+approval 54%: 600 of 600 answers read; spent $8.76
+approval 60%: 600 of 600 answers read; spent $10.99
+
+approval   AI voters' swing   usual swing in history   (president's party, points)
+  36%          -1.9               -12.7
+  42%          +1.1               -10.1
+  48%          +2.4                -7.6
+  54%          +5.6                -5.0
+  60%          +6.6                -2.4
+
+per approval point: AI 0.36, history 0.43
+correction line: usual swing = -10.80 + 1.17 x AI swing
+exit code 0
+finished 2026-12-12 05:06:14 UTC

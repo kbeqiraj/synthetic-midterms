@@ -1,0 +1,35 @@
+{
+ "Senate": {
+  "races": 31,
+  "before_mean_miss": -3.60895553228779,
+  "before_average_size": 7.222264054107701,
+  "full_mean_miss": 1.5928382546914848,
+  "full_average_size": 5.9212021314474566,
+  "right_winner": 0.9032258064516129
+ },
+ "Governor": {
+  "races": 33,
+  "before_mean_miss": 0.6195012727538615,
+  "before_average_size": 9.068605886196805,
+  "full_mean_miss": 5.821295059733137,
+  "full_average_size": 10.16714859071825,
+  "right_winner": 0.8484848484848485
+ },
+ "Both": {
+  "races": 64,
+  "before_mean_miss": -1.4286574921881887,
+  "before_average_size": 8.174284061278644,
+  "full_mean_miss": 3.773136294791086,
+  "full_average_size": 8.110518274508959,
+  "right_winner": 0.875
+ },
+ "States with 100+ voters asked": {
+  "races": 30,
+  "before_mean_miss": -3.201423604695336,
+  "before_average_size": 7.08384139749741,
+  "full_mean_miss": 2.0003701822839393,
+  "full_average_size": 7.175376736532726,
+  "right_winner": 0.9
+ },
+ "correlation_with_actual": 0.8128877433756757
+}

@@ -1,0 +1,30 @@
+started 2026-12-12 05:06:37 UTC
+2010: 2,000 of 2,000 answers read; spent $4.53
+2014: 2,000 of 2,000 answers read; spent $9.78
+2018: 2,000 of 2,000 answers read; spent $15.28
+Traceback (most recent call last):
+  File "steps/3_practice_runs.py", line 45, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "steps/3_practice_runs.py", line 31, in main
+    answers = await ai.ask_many(questions, news(year), tag=f"practice-{year}")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "crowd/ask.py", line 85, in ask_many
+    raise r
+  File "crowd/ask.py", line 79, in one
+    return await self.ask(q, news, tag, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "crowd/ask.py", line 51, in ask
+    raise OverBudget(f"spent ${self.cost():.2f}, over the ${self.budget:.2f} limit for this step")
+crowd.ask.OverBudget: spent $20.00, over the $20.00 limit for this step
+exit code 1
+finished 2026-12-12 05:11:49 UTC

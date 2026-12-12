@@ -1,0 +1,89 @@
+{
+ "actual": 14.408584107050244,
+ "full_model": 15.042855198418453,
+ "ai_voters_and_turnout": 9.841061411439178,
+ "added_back": 5.201793786979275,
+ "shortfall_rate": 0.3758249972530363,
+ "special_election_swing": {
+  "2010": -12.722999999999999,
+  "2014": -9.533636363636363,
+  "2018": 10.295833333333333,
+  "2022": -2.5785714285714287,
+  "2026": 13.841
+ },
+ "range_90_redrawing_voters": [
+  14.793694116902692,
+  15.329008807279902
+ ],
+ "leaving_out_each_past_midterm": {
+  "2010": 15.174246577845446,
+  "2014": 15.187083393342828,
+  "2018": 15.037599689492776,
+  "2022": 14.861749401335764
+ },
+ "turnout_balance": {
+  "from_special_elections": 1.0207290251412047,
+  "from_nc_early_vote": 1.2339472664525453,
+  "target": 1.122285966392595
+ },
+ "electorate_harris_minus_trump": 3.4419175958480515,
+ "turnout_model": 0.5328656262060761,
+ "turnout_ai_says": 0.7285199374494885,
+ "news_effect_points": 2.762,
+ "baselines": {
+  "Polls (average of five trackers)": 9.106,
+  "Special elections only": 10.410125470136201,
+  "The usual midterm swing": 4.186547251825753,
+  "Same as 2022": -2.774922918807814
+ },
+ "past_midterms": {
+  "2010": {
+   "actual": -6.874674986999479,
+   "ai_voters_and_turnout": -0.5904318309989403,
+   "full_model": -5.4928315761175694,
+   "polls": -10.217391304347831,
+   "special_elections_only": -9.297631249771934,
+   "turnout_balance_aimed": 0.8663037389538975,
+   "turnout_balance_real": 0.8191977592066044,
+   "practice_run_with_real_turnout": -2.244921793925925
+  },
+  "2014": {
+   "actual": -6.049822064056934,
+   "ai_voters_and_turnout": -3.223366013986659,
+   "full_model": -6.9056887917827705,
+   "polls": -2.702702702702701,
+   "special_elections_only": -5.713560822232781,
+   "turnout_balance_aimed": 0.856907734236192,
+   "turnout_balance_real": 0.8695715970125649,
+   "practice_run_with_real_turnout": -2.7669049786612145
+  },
+  "2018": {
+   "actual": 8.757637474541754,
+   "ai_voters_and_turnout": 5.714346681519972,
+   "full_model": 9.579868827400098,
+   "polls": 7.926167209554837,
+   "special_elections_only": 2.474472861266806,
+   "turnout_balance_aimed": 1.0053394312421913,
+   "turnout_balance_real": 0.9786805698908284,
+   "practice_run_with_real_turnout": 4.8786388651670265
+  },
+  "2022": {
+   "actual": -2.774922918807814,
+   "ai_voters_and_turnout": -0.5028069480638199,
+   "full_model": -1.438158628037742,
+   "polls": -2.6737967914438503,
+   "special_elections_only": -0.3988437849183375,
+   "turnout_balance_aimed": 0.9235446069023099,
+   "turnout_balance_real": 0.9375165254359329,
+   "practice_run_with_real_turnout": 0.014711052248561658
+  }
+ },
+ "past_average_miss": {
+  "full_model": 1.0991764455590405,
+  "polls": 1.9056080177633665,
+  "ai_voters_and_turnout": 3.606526492459148,
+  "special_elections_only": 2.854615312940258
+ },
+ "answers_read": 6000,
+ "draws": 300
+}

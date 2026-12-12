@@ -1,0 +1,25 @@
+started 2026-12-12 05:20:01 UTC
+PAST MIDTERMS (Democratic lead in points; each year handled as if it had not happened yet)
+           actual  AI + turnout  full model   miss    polls   miss  specials only   miss
+  2010     R +6.9        R +0.6      R +5.5   +1.4  R +10.2   -3.3         R +9.3   -2.4
+  2014     R +6.0        R +3.2      R +6.9   -0.9   R +2.7   +3.3         R +5.7   +0.3
+  2018     D +8.8        D +5.7      D +9.6   +0.8   D +7.9   -0.8         D +2.5   -6.3
+  2022     R +2.8        R +0.5      R +1.4   +1.3   R +2.7   +0.1         R +0.4   +2.4
+  average miss: full model 1.1, polls 1.9, special elections only 2.9, AI + turnout 3.6
+
+2026 HOUSE VOTE. Actual: D +14.4
+  Full model                                  D +15.0   miss  +0.6
+  Special elections only                      D +10.4   miss  -4.0
+  AI voters + turnout model, nothing added     D +9.8   miss  -4.6
+  Polls (average of five trackers)             D +9.1   miss  -5.3
+  The usual midterm swing                      D +4.2   miss -10.2
+  Same as 2022                                 R +2.8   miss -17.2
+
+shortfall rate 0.376 x special-election swing +13.8 = +5.2 points added
+9 in 10 range when the voters are redrawn: D +14.8 to D +15.3
+leaving each past midterm out of the learning: 2010 D +15.2, 2014 D +15.2, 2018 D +15.0, 2022 D +14.9
+turnout balance aimed for: 1.122 (special elections 1.021, North Carolina early vote 1.234)
+who shows up, by 2024 vote: Harris voters minus Trump voters +3.4 points; turnout 53% (the AI voters say 73%)
+the news moved the chance of voting Democratic by +2.8 points on average (1,000 voters asked both ways)
+exit code 0
+finished 2026-12-12 05:20:13 UTC
